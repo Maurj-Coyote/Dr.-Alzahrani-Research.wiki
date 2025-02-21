@@ -119,14 +119,13 @@ print(f"Model accuracy: {accuracy * 100:.2f}% 🎉")
   - Adjust hyperparameters like `max_iter` or use cross-validation.
 
 ## 🔥 Error Table: Critique of Original Guide
-```markdown
 | Issue | Original Guide | Improved Guide |
 |-------|---------------|---------------|
 | Lack of Explanation of `max_iter` | Simply suggests changing `max_iter` without explanation | Provides explanation of what `max_iter` does and when to modify it |
 | No Alternative Model Discussion | States that Logistic Regression is good without considering other models | Compares Logistic Regression with other models like SVMs and Neural Networks |
 | No Explanation of Threshold | Mentions threshold but does not explain it | Defines threshold and explains its impact on predictions |
 | No Guidance for Low Accuracy | Mentions accuracy but does not suggest improvements | Offers strategies for improving accuracy, including hyperparameter tuning and feature engineering |
-```
+
 
 ➡️ **Next Steps 🚀**
 Now that you’ve learned how to build a Logistic Regression model, you can explore other machine learning algorithms like Decision Trees, Random Forests, or Neural Networks for more complex classification tasks!
