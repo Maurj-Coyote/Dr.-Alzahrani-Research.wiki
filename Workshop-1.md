@@ -9,7 +9,7 @@ By simplifying complex concepts, these workshops empower students and researcher
 
 ---
 
-##🟥 🔍 What is High-Performance Computing (HPC)? ⚡
+## 🟥🔍 What is High-Performance Computing (HPC)? ⚡
 High-Performance Computing (HPC) refers to the use of **supercomputers** and **parallel processing** to handle extremely complex calculations. Unlike normal computers that process tasks sequentially, **HPC systems process vast amounts of data simultaneously**, making them essential for research in AI, simulations, and data analysis.
 
 ### **How is HPC Different from Normal Computers?**
