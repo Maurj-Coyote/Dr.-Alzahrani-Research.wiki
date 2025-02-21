@@ -87,14 +87,13 @@ print("Answer: ", answer)
 ```
 
 ## 🔥 Error Table: Critique of Original Guide
-```markdown
 | Issue | Original Guide | Improved Guide |
 |-------|---------------|---------------|
 | No Explanation of Llama Model | Assumes users know what Llama 3.3 is | Defines Llama 3.3 and compares it to ChatGPT |
 | No Justification for Docker | Says Docker is required but doesn’t explain why | Provides benefits of Docker and an alternative setup |
 | No Explanation of FAISS | Mentions FAISS but doesn’t explain it | Defines FAISS and explains how it stores documents |
 | No Handling of Missing Data | Assumes AI always provides an answer | Explains how AI handles missing information |
-```
+
 
 ➡️ **Next Steps 🚀**
 Now that you’ve learned how to combine RAG and the Llama model, you can dive deeper into more advanced AI tasks like fine-tuning models, adding more complex retrieval strategies, or using RAG for larger datasets.
