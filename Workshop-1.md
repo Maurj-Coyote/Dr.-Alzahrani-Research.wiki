@@ -29,16 +29,6 @@ The **AI digital gap** refers to the divide between those who have access to AI 
 
 ---
 
-## 🟥📚 Explore the Workshops
-These workshops are **hands-on and practical**, designed to teach students the fundamentals of AI and HPC through interactive learning.
-
-- **[Simple Machine Learning Model: Logistic Regression](#)** – Learn to build and test a basic ML model.
-- **[Retrieving Information Using RAG and Llama Model](#)** – Implement a powerful AI retrieval system.
-- **[Ethical AI & Future Trends](#)** – Understand AI ethics and responsible AI development.
-- **[More Workshops Coming Soon!](#)**
-
----
-
 ## 🟥🤔 How Can a Non-STEM Student Use AI and HPC?
 AI and HPC are **not just for programmers**—they can be applied in various fields!
 
