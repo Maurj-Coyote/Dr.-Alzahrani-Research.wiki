@@ -9,7 +9,7 @@ By simplifying complex concepts, these workshops empower students and researcher
 
 ---
 
-🟥 ## 🔍 What is High-Performance Computing (HPC)? ⚡
+##🟥 🔍 What is High-Performance Computing (HPC)? ⚡
 High-Performance Computing (HPC) refers to the use of **supercomputers** and **parallel processing** to handle extremely complex calculations. Unlike normal computers that process tasks sequentially, **HPC systems process vast amounts of data simultaneously**, making them essential for research in AI, simulations, and data analysis.
 
 ### **How is HPC Different from Normal Computers?**
@@ -19,7 +19,7 @@ High-Performance Computing (HPC) refers to the use of **supercomputers** and **p
 
 ---
 
-🟥 ## 🌐 Bridging the AI Digital Gap
+##🟥 🌐 Bridging the AI Digital Gap
 The **AI digital gap** refers to the divide between those who have access to AI knowledge and technology and those who do not. Many students and professionals **lack exposure to AI and HPC** due to technical barriers, limited resources, or background knowledge.
 
 ### **Why Does This Matter?**
@@ -29,7 +29,7 @@ The **AI digital gap** refers to the divide between those who have access to AI 
 
 ---
 
-🟥 ## 📚 Explore the Workshops
+##🟥 📚 Explore the Workshops
 These workshops are **hands-on and practical**, designed to teach students the fundamentals of AI and HPC through interactive learning.
 
 - **[Simple Machine Learning Model: Logistic Regression](#)** – Learn to build and test a basic ML model.
@@ -39,7 +39,7 @@ These workshops are **hands-on and practical**, designed to teach students the f
 
 ---
 
-🟥 ## 🤔 How Can a Non-STEM Student Use AI and HPC?
+##🟥 🤔 How Can a Non-STEM Student Use AI and HPC?
 AI and HPC are **not just for programmers**—they can be applied in various fields!
 
 ### **Do You Need to Learn Programming First?**
