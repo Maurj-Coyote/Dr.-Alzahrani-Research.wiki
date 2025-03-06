@@ -67,29 +67,26 @@ Hugging Face provides AI models for **text generation, translation, and more**.
 ▶ Run the code (Click the play button ▶)
 
 # 📚 Step 3: Import Required Libraries
-python
-Copy
-Edit
+```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
+```
 ▶ Run the code
 
 🧠 Step 4: Load a Pre-Trained LLM
 💡 We will use GPT-2, a popular model that generates human-like text.
 
-python
-Copy
-Edit
+```python
 # Load a pre-trained model for text generation
 generator = pipeline('text-generation', model='gpt2')
+```
 ▶ Run the code
 
 📝 Step 5: Generate Text Using the LLM
-python
-Copy
-Edit
+```python
 # Use the model to generate text based on a given prompt
 output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
 print(output[0]['generated_text'])
+```
 ▶ Run the code
 
 📌 Expected Output:
@@ -100,9 +97,7 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 🤖 4. Using LLMs for Question Answering
 💡 LLMs can also answer questions based on a given context!
 
-python
-Copy
-Edit
+```python
 # Load a pre-trained model for question answering
 qa_pipeline = pipeline('question-answering', model='distilbert-base-uncased-distilled-squad')
 
@@ -113,6 +108,7 @@ question = "What does Hugging Face do?"
 # Use the model to answer the question based on the context
 result = qa_pipeline(question=question, context=context)
 print("Answer:", result['answer'])
+```
 ▶ Run the code
 
 📌 Expected Output:
