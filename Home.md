@@ -29,7 +29,6 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 
 📌 Image Source: <a href="https://blog.seeburger.com/learning-is-a-lifelong-task-also-for-ai-language-models/" target="_blank">Learning Is a Lifelong Task– Also for AI Language Models?</a>  
 
-🖼 **Google Image:** *How AI learns from text*  
 🔗 *This image shows a basic neural network, which powers LLMs.*
 
 ---
