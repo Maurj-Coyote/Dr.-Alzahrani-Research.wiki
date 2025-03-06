@@ -90,6 +90,7 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 
 🎯 Exercise: Try changing the prompt to something funny or mysterious! 🔥
 
+---
 # 🤖 4. Using LLMs for Question Answering
 💡 LLMs can also answer questions based on a given context!    
 1️⃣ Copy and paste the following code in a new cell  
@@ -109,6 +110,7 @@ print("Answer:", result['answer'])
 ```
 ▶ Run the code
 
+---
 📌 Expected Output: Hugging Face provides tools and models for natural language processing.
 # 🎯 5. Wrap-Up & Next Steps
 🎉 Congratulations! Today you learned how to:
