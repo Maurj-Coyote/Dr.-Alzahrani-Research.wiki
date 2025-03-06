@@ -65,7 +65,7 @@ Hugging Face provides AI models for **text generation, translation, and more**.
 !pip install transformers  # Install Hugging Face's transformer library for LLMs
 ▶ Run the code (Click the play button ▶)
 
-📚 Step 3: Import Required Libraries
+# 📚 Step 3: Import Required Libraries
 python
 Copy
 Edit
