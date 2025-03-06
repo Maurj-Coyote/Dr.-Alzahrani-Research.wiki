@@ -119,7 +119,7 @@ print("Answer:", result['answer'])
 - ✅ Use LLMs for question answering 💬
 - ✅ Work with Hugging Face models 🤖
 
-🚀 **Next Workshop:** Deep Dive into NLP with Transformers!
+🚀 **Next Workshop:** 🤖 Introduction to LLMs & 🔍 Retrieval-Augmented Generation (RAG)
 
 🔗 **Additional AI Resources** 📚
 
