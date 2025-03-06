@@ -70,7 +70,7 @@ from transformers import pipeline  # Import pipeline from Hugging Face for easy 
 ### 🧠 Step 3: Load a Pre-Trained LLM
 💡 We will use GPT-2, a popular model that generates human-like text.    
 1️⃣ Copy and paste the following code in a new cell  
-2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca314f-6660-8004-9ea0-f9cd14ef5afc" target="_blank">ChatGPT Link</a>
+2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca3324-22bc-8004-80e7-774a16044e2e" target="_blank">ChatGPT Link</a>
 
 ```python
 # Load a pre-trained model for text generation
@@ -80,7 +80,7 @@ generator = pipeline('text-generation', model='gpt2')
 
 ### 📝 Step 4: Generate Text Using the LLM    
 1️⃣ Copy and paste the following code in a new cell  
-2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca314f-6660-8004-9ea0-f9cd14ef5afc" target="_blank">ChatGPT Link</a>
+2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca3389-61d4-8004-bc22-69c33c05e7b0" target="_blank">ChatGPT Link</a>
 ```python
 # Use the model to generate text based on a given prompt
 output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
