@@ -122,4 +122,5 @@ print("Answer:", result['answer'])
 🚀 **Next Workshop:** Deep Dive into NLP with Transformers!
 
 🔗 **Additional AI Resources** 📚
-📌 Keep learning AI, and see you at the next workshop! 🚀
+
+🎉 Keep learning AI, and see you at the next workshop! 🚀
