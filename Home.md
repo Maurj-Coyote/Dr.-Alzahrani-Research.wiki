@@ -68,7 +68,9 @@ from transformers import pipeline  # Import pipeline from Hugging Face for easy 
 ▶ Run the code(Click the play button ▶)
 
 ### 🧠 Step 3: Load a Pre-Trained LLM
-💡 We will use GPT-2, a popular model that generates human-like text.
+💡 We will use GPT-2, a popular model that generates human-like text.    
+1️⃣ Copy and paste the following code in a new cell  
+2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca314f-6660-8004-9ea0-f9cd14ef5afc" target="_blank">ChatGPT Link</a>
 
 ```python
 # Load a pre-trained model for text generation
