@@ -118,6 +118,7 @@ print("Answer:", result['answer'])
 - ✅ Use LLMs for text generation ✍️
 - ✅ Use LLMs for question answering 💬
 - ✅ Work with Hugging Face models 🤖
+
 🚀 **Next Workshop:** Deep Dive into NLP with Transformers!
 
 🔗 **Additional AI Resources** 📚
