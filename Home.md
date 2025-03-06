@@ -58,8 +58,8 @@ Edit
 ## 🔧 3. Hands-on: Using a Pre-Trained LLM
 
 ### 💻 Step 1: Open Google Colab
-1. Open [Google Colab](https://colab.research.google.com/)  
-2. Click **+ New Notebook**  
+1️⃣ Open [Google Colab](https://colab.research.google.com/)  
+2️⃣ Click **+ New Notebook**  
 
 ### 📚 Step 2: Import Required Libraries
 ```python
