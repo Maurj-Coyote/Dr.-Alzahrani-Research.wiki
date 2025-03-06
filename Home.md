@@ -61,22 +61,13 @@ Edit
 1. Open [Google Colab](https://colab.research.google.com/)  
 2. Click **+ New Notebook**  
 
-### 💾 Step 2: Install the Hugging Face Library
-👉 **What is Hugging Face?**  
-Hugging Face provides AI models for **text generation, translation, and more**.
-
-```python
-!pip install transformers  # Install Hugging Face's transformer library for LLMs
-```
-▶ Run the code (Click the play button ▶)
-
-### 📚 Step 3: Import Required Libraries
+### 📚 Step 2: Import Required Libraries
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
 ```
 ▶ Run the code
 
-### 🧠 Step 4: Load a Pre-Trained LLM
+### 🧠 Step 3: Load a Pre-Trained LLM
 💡 We will use GPT-2, a popular model that generates human-like text.
 
 ```python
@@ -85,7 +76,7 @@ generator = pipeline('text-generation', model='gpt2')
 ```
 ▶ Run the code
 
-### 📝 Step 5: Generate Text Using the LLM
+### 📝 Step 4: Generate Text Using the LLM
 ```python
 # Use the model to generate text based on a given prompt
 output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
