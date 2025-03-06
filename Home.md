@@ -26,6 +26,7 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 - ✅ AI-generated stories and essays 📖  
 
 <img src="https://assets-160c6.kxcdn.com/wp-content/uploads/2024/07/Selfservice-System-de-en.jpg" alt="Self-Service System" width="500">
+📌 *Image Source: [Kiosk Embedded Systems](https://www.kioskembedded.com/)*  
 
 🖼 **Google Image:** *How AI learns from text*  
 🔗 *This image shows a basic neural network, which powers LLMs.*
