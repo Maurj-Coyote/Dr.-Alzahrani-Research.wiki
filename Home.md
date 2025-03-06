@@ -62,6 +62,8 @@ Edit
 2️⃣ Click **+ New Notebook**  
 
 ### 📚 Step 2: Import Required Libraries
+1️⃣ Copy and paste the following code in a new cell
+2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca314f-6660-8004-9ea0-f9cd14ef5afc" target="_blank">ChatGPT Link</a>
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
 ```
