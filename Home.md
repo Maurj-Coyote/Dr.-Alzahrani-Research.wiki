@@ -66,13 +66,13 @@ Hugging Face provides AI models for **text generation, translation, and more**.
 ```
 ▶ Run the code (Click the play button ▶)
 
-# 📚 Step 3: Import Required Libraries
+### 📚 Step 3: Import Required Libraries
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
 ```
 ▶ Run the code
 
-🧠 Step 4: Load a Pre-Trained LLM
+### 🧠 Step 4: Load a Pre-Trained LLM
 💡 We will use GPT-2, a popular model that generates human-like text.
 
 ```python
@@ -81,7 +81,7 @@ generator = pipeline('text-generation', model='gpt2')
 ```
 ▶ Run the code
 
-📝 Step 5: Generate Text Using the LLM
+### 📝 Step 5: Generate Text Using the LLM
 ```python
 # Use the model to generate text based on a given prompt
 output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
@@ -94,7 +94,7 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 
 🎯 Exercise: Try changing the prompt to something funny or mysterious! 🔥
 
-🤖 4. Using LLMs for Question Answering
+# 🤖 4. Using LLMs for Question Answering
 💡 LLMs can also answer questions based on a given context!
 
 ```python
@@ -117,7 +117,7 @@ sql
 Copy
 Edit
 Answer: Hugging Face provides tools and models for natural language processing.
-🎯 5. Wrap-Up & Next Steps
+# 🎯 5. Wrap-Up & Next Steps
 🎉 Congratulations! Today you learned how to:
 
 ✅ Use LLMs for text generation ✍️
