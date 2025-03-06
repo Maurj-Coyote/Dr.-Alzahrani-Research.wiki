@@ -94,7 +94,9 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 🎯 Exercise: Try changing the prompt to something funny or mysterious! 🔥
 
 # 🤖 4. Using LLMs for Question Answering
-💡 LLMs can also answer questions based on a given context!
+💡 LLMs can also answer questions based on a given context!    
+1️⃣ Copy and paste the following code in a new cell  
+2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca3409-bb50-8004-9282-492b6c5afc00" target="_blank">ChatGPT Link</a>
 
 ```python
 # Load a pre-trained model for question answering
