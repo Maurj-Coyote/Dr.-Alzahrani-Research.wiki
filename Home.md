@@ -111,18 +111,13 @@ print("Answer:", result['answer'])
 ```
 ▶ Run the code
 
-📌 Expected Output:
-
-sql
-Copy
-Edit
-Answer: Hugging Face provides tools and models for natural language processing.
+📌 Expected Output: Hugging Face provides tools and models for natural language processing.
 # 🎯 5. Wrap-Up & Next Steps
 🎉 Congratulations! Today you learned how to:
 
-✅ Use LLMs for text generation ✍️
-✅ Use LLMs for question answering 💬
-✅ Work with Hugging Face models 🤖
+- ✅ Use LLMs for text generation ✍️
+- ✅ Use LLMs for question answering 💬
+- ✅ Work with Hugging Face models 🤖
 🚀 Next Workshop: Deep Dive into NLP with Transformers!
 
 🔗 Additional AI Resources 📚
