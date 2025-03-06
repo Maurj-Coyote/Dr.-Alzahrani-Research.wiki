@@ -78,7 +78,9 @@ generator = pipeline('text-generation', model='gpt2')
 ```
 ▶ Run the code
 
-### 📝 Step 4: Generate Text Using the LLM
+### 📝 Step 4: Generate Text Using the LLM    
+1️⃣ Copy and paste the following code in a new cell  
+2️⃣ Explanation of Code: <a href="https://chatgpt.com/share/67ca314f-6660-8004-9ea0-f9cd14ef5afc" target="_blank">ChatGPT Link</a>
 ```python
 # Use the model to generate text based on a given prompt
 output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
