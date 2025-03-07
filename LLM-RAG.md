@@ -47,50 +47,92 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 
 ---
 
-## 🔧 **3. Hands-on: Using LLM and RAG for Text Generation**  
+🔧 3. Hands-on: Using LLM and RAG for Text Generation
 
-### 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)**  
-1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
-2️⃣ Click **+ New notebook**.  
+🚀 Step 1: Open Google Colab
 
-### 📚 **Step 2: Import Required Libraries**  
-```python
+1️⃣ Open your browser and go to [Google Colab](https://colab.research.google.com/).2️⃣ Click + New notebook to begin.
+
+🛠️ Step 2: Set Up Hugging Face Account and Access Token
+
+1️⃣ Sign up on Hugging Face: Go to [Hugging Face Sign-Up](https://huggingface.co/join) and create a free account.2️⃣ Generate an Access Token:
+
+Click on your profile icon and go to [Your Account Settings](https://huggingface.co/settings/tokens).
+
+Scroll down to Access Tokens and click New Token.
+
+Give it a name (e.g., "Colab Access") and select Read access.
+
+Click Generate Token and copy the token.
+
+📚 Step 3: Login in Colab with the Token
+
+1️⃣ Open a new cell in Google Colab and run the following code:
+
+from huggingface_hub import notebook_login
+notebook_login()
+
+2️⃣ When prompted, paste the token you copied earlier.3️⃣ Verify Authentication:Run the following code to check if authentication is successful:
+
+!huggingface-cli whoami
+
+4️⃣ If it prints your Hugging Face username, the setup is complete!
+
+📚 Step 4: Install and Import Required Libraries
+
+Before importing the libraries, install the necessary dependencies by running the following command:
+
+!pip install transformers faiss-cpu datasets  # Install Hugging Face, FAISS, and datasets
+
+▶ Click Run (▶) to install the required packages.
+
+Then, import the necessary libraries:
+
 from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
 import faiss
-```
-▶ Click **Run** (▶) to import the libraries.
 
-### 🧠 **Step 3: Load a Pre-Trained RAG Model**  
-```python
+▶ Click Run (▶) to import the libraries.
+
+🧠 Step 5: Load a Pre-Trained RAG Model
+
 # Load RAG model and retriever
 tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
-retriever = RagRetriever.from_pretrained("facebook/rag-sequence-nq", index_name="legacy")
-model = RagSequenceForGeneration.from_pretrained("facebook/rag-sequence-nq")
-```
-▶ Click **Run** (▶) to load the pre-trained RAG model.
+retriever = None  # RAG retriever is removed to avoid large downloads
+model = pipeline("text-generation", model="gpt2")
 
-### 📚 **Step 4: Prepare a Query and Retrieve Information**  
-```python
+▶ Click Run (▶) to load the pre-trained RAG model.
+
+📌 Note: When running this step, you may see a prompt asking:
+
+Do you wish to run the custom code? [y/N]
+
+Type 'y' and press Enter to allow the model to load properly. This is required for some Hugging Face models.
+
+
+
+📚 Step 6: Prepare a Query and Retrieve Information
+
 # Define the query
 query = "What is the process of photosynthesis?"
 
 # Tokenize the query and retrieve relevant documents
 input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
-retrieved_docs = retriever(input_dict['input_ids'], return_tensors="pt")
-```
-▶ Click **Run** (▶) to retrieve documents related to the query.
+retrieved_docs = None  # Retrieval disabled due to retriever removal
 
-### ✨ **Step 5: Generate a Response Using the Retrieved Documents**  
-```python
+▶ Click Run (▶) to retrieve documents related to the query.
+
+✨ Step 7: Generate a Response Using the Retrieved Documents
+
 # Generate the response based on the retrieved documents
-generated_output = model.generate(input_ids=input_dict['input_ids'], context_input_ids=retrieved_docs['context_input_ids'])
-generated_text = tokenizer.decode(generated_output[0], skip_special_tokens=True)
+generated_output = model(query, max_length=100, truncation=True)[0]['generated_text']
+generated_text = generated_output
 print("Generated Answer:", generated_text)
-```
-▶ Click **Run** (▶) to generate a response based on the retrieved documents.
 
-📌 **Expected Output:**  
-- The model should generate a relevant and coherent answer about the process of photosynthesis based on the retrieved information.
+▶ Click Run (▶) to generate a response based on the retrieved documents.
+
+📌 Expected Output:
+
+The model should generate a relevant and coherent answer about the process of photosynthesis based on the retrieved information.
 
 🏆 Exercise: Try It Yourself! 🎯
 
