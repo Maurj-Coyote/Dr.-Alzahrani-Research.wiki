@@ -58,7 +58,7 @@ Input: "The sky is" Predicted Output: "blue because of the way light scatters."
 ### 📚 Step 2: Import Required Libraries
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67ca314f-6660-8004-9ea0-f9cd14ef5afc" target="_blank">ChatGPT Link</a>
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
@@ -69,7 +69,7 @@ from transformers import pipeline  # Import pipeline from Hugging Face for easy 
 💡 We will use GPT-2, a popular model that generates human-like text.    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67ca3324-22bc-8004-80e7-774a16044e2e" target="_blank">ChatGPT Link</a>
+Explanation of Code: <a href="https://chatgpt.com/share/67caf3f2-c6ac-8004-a5d5-a34e8a75b783" target="_blank">ChatGPT Link</a>
 
 ```python
 # Load a pre-trained model for text generation
@@ -80,7 +80,7 @@ generator = pipeline('text-generation', model='gpt2')
 ### 📝 Step 4: Generate Text Using the LLM    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67ca3389-61d4-8004-bc22-69c33c05e7b0" target="_blank">ChatGPT Link</a>
+Explanation of Code: <a href="https://chatgpt.com/share/67caf460-e874-8004-a418-040789cda3cf" target="_blank">ChatGPT Link</a>
 ```python
 # Use the model to generate text based on a given prompt
 output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
@@ -98,7 +98,7 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 💡 LLMs can also answer questions based on a given context!    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67ca3409-bb50-8004-9282-492b6c5afc00" target="_blank">ChatGPT Link</a>
+Explanation of Code: <a href="https://chatgpt.com/share/67caf4c1-cfe4-8004-b55c-20ed9f92f25c" target="_blank">ChatGPT Link</a>
 
 ```python
 # Load a pre-trained model for question answering
