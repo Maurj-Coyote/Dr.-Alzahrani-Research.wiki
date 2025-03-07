@@ -59,7 +59,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 1️⃣ **Sign up on Hugging Face**: Go to [Hugging Face Sign-Up](https://huggingface.co/join) and create a free account.\
 2️⃣ **Generate an Access Token**:
 
-- Click on your profile icon and go to **[[Your Account Settings](https://huggingface.co/settings/tokens)](https://huggingface.co/settings/tokens)**.
+- Click on your profile icon and go to **[Your Account Settings](https://huggingface.co/settings/tokens)**.
 - Scroll down to **Access Tokens** and click **New Token**.
 - Give it a name (e.g., "Colab Access") and select **Read** access.
 - Click **Generate Token** and copy the token.
