@@ -73,7 +73,8 @@ ls -lh
 ## 🤖 3. Running a Pre-Trained LLM on HPC
 ### 🏗️ Step 3: Load Dataset into Jupyter Notebook
 1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
-2️⃣ In the first code cell, run:
+2️⃣ In the first code cell, run:    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1794-47c4-8004-86e4-4231aa963ed4)
 ```python
 import pandas as pd
 
@@ -93,6 +94,8 @@ print("\nColumn Names:", playstore_df.columns.tolist())
 
 ### ✍️ Step 4: Text Generation with GPT-2
 This step demonstrates how an LLM can generate text based on a given prompt.
+
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb17fa-9d94-8004-82cf-28100b37fbdb)
 
 1️⃣ In a new code cell, import the necessary library:
 ```python
@@ -117,6 +120,8 @@ print(output[0]['generated_text'])
 
 ### 🤔 Step 5: Analyze App Descriptions with GPT-2
 Instead of manually writing descriptions, let’s use GPT-2 to generate app descriptions automatically.
+
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1863-4454-8004-844c-41cb9b1f197e)
 
 1️⃣ Extract app names and format them into prompts:
 ```python
