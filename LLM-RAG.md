@@ -67,6 +67,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 ### 📚 **Step 3: Login in Colab with the Token**
 
 1️⃣ Open a new cell in Google Colab and run the following code:
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 from huggingface_hub import notebook_login
@@ -76,6 +77,7 @@ notebook_login()
 2️⃣ When prompted, paste the token you copied earlier.\
 3️⃣ **Verify Authentication**:\
 Run the following code to check if authentication is successful:
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 !huggingface-cli whoami
@@ -88,6 +90,9 @@ Run the following code to check if authentication is successful:
 ### 📚 **Step 4: Install and Import Required Libraries**
 
 Before importing the libraries, install the necessary dependencies by running the following command:
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 !pip install transformers faiss-cpu datasets  # Install Hugging Face, FAISS, and datasets
@@ -96,6 +101,9 @@ Before importing the libraries, install the necessary dependencies by running th
 ▶ Click **Run** (▶) to install the required packages.
 
 Then, import the necessary libraries:
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
@@ -105,6 +113,9 @@ import faiss
 ▶ Click **Run** (▶) to import the libraries.
 
 ### 🧠 **Step 5: Load a Pre-Trained RAG Model**
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 # Load RAG model and retriever
@@ -126,6 +137,9 @@ Type **'y'** and press **Enter** to allow the model to load properly. This is re
 
 
 ### 📚 **Step 6: Prepare a Query and Retrieve Information**
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 # Define the query
@@ -139,6 +153,9 @@ retrieved_docs = None  # Retrieval disabled due to retriever removal
 ▶ Click **Run** (▶) to retrieve documents related to the query.
 
 ### ✨ **Step 7: Generate a Response Using the Retrieved Documents**
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
 
 ```python
 # Generate the response based on the retrieved documents
