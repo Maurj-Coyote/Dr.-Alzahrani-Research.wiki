@@ -125,7 +125,7 @@ print("Answer:", result['answer'])
 - ✅ Use LLMs for question answering 💬
 - ✅ Work with Hugging Face models 🤖
 
-🚀 **Next Workshop:** 🤖 Introduction to LLMs & 🔍 Retrieval-Augmented Generation (RAG)
+🚀 **Next Workshop:** [📚 LLM + RAG (AI-Powered Search)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-llm-rag)
 
 🔗 Additional AI Resources 📚
 
