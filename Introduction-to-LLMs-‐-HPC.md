@@ -188,10 +188,10 @@ print("Generated text saved successfully!")
 
 ## 🔗 Additional AI & HPC Resources 📚  
 
-📌 [**[CSUSB HPC Guide](https://hpc.csusb.edu/)**](https://hpc.csusb.edu) – Learn more about HPC & JupyterLab.  
-📌 [**[Hugging Face Transformers Documentation](https://huggingface.co/docs)**](https://huggingface.co/docs) – Learn to use pre-trained LLMs.  
-📌 [**[Google Colab Guide](https://colab.research.google.com/)**](https://colab.research.google.com/) – Cloud-based Jupyter Notebook for AI experiments.  
-📌 [**[Deep Learning with Python – Francois Chollet](https://www.amazon.com/dp/1617294438)**](https://www.amazon.com/dp/1617294438) – A great book on deep learning fundamentals.  
-📌 [**[Stanford CS224N: NLP with Deep Learning](http://web.stanford.edu/class/cs224n/)**](http://web.stanford.edu/class/cs224n/) – Stanford’s NLP course for understanding LLMs.  
+- **[CSUSB HPC Guide](https://hpc.csusb.edu/)** – Learn more about HPC & JupyterLab.  
+- **[Hugging Face Transformers Documentation](https://huggingface.co/docs)** – Learn to use pre-trained LLMs.  
+- **[Google Colab Guide](https://colab.research.google.com/)** – Cloud-based Jupyter Notebook for AI experiments.  
+- **[Deep Learning with Python – Francois Chollet](https://www.amazon.com/dp/1617294438)** – A great book on deep learning fundamentals.  
+- **[Stanford CS224N: NLP with Deep Learning](http://web.stanford.edu/class/cs224n/)** – Stanford’s NLP course for understanding LLMs.  
 
 🎉 **Keep exploring AI on HPC, and see you at the next workshop! 🚀** 
