@@ -1,31 +1,39 @@
-🚀✨ Workshop: Introduction to Large Language Models (LLMs) on HPC ✨🚀
-🎯 Goal
-🤖 Understand what a Large Language Model (LLM) is and how it can be used for text generation, question answering, and more, using HPC and JupyterLab. No prior experience needed—just bring your curiosity! 🚀
+# 🚀✨ Workshop: Introduction to Large Language Models (LLMs) on HPC ✨🚀  
 
-📌 What You Will Learn 🧠💡
-✅ How to access and navigate CSUSB HPC & JupyterLab 🖥️
-✅ What is a Large Language Model (LLM)? 📚
-✅ How LLMs work and generate text ✍️
-✅ How to use pre-trained LLMs for text generation and question answering 🤖
-✅ Hands-on coding with HPC for high-performance AI tasks 🚀
-✅ Basics of Hugging Face Transformers for working with LLMs
+## 🎯 Goal  
+🤖 Understand what a **Large Language Model (LLM)** is and how it can be used for text generation, question answering, and more, using **HPC and JupyterLab**. No prior experience needed—just bring your curiosity! 🚀  
 
-🔍 1. Accessing HPC & Setting Up Environment
-💻 Step 1: Access HPC Terminal via JupyterHub
-1️⃣ Go to HPC.
-2️⃣ Click CI Logon and log in using your school account.
-3️⃣ After logging in, open your HPC Terminal within JupyterLab.
+---
 
-✅ You’re now ready to set up your LLM environment!
+## 📌 What You Will Learn 🧠💡  
+✅ How to access and navigate **CSUSB HPC & JupyterLab** 🖥️  
+✅ What is a **Large Language Model (LLM)?** 📚  
+✅ How LLMs work and generate text ✍️  
+✅ How to use **pre-trained LLMs** for text generation and question answering 🤖  
+✅ Hands-on coding with **HPC for high-performance AI tasks** 🚀  
+✅ Basics of **Hugging Face Transformers** for working with LLMs  
 
-🔧 2. Installing Dependencies & Setting Up Hugging Face
-💻 Step 2: Install Essential Libraries
-Open the HPC Terminal and run the following commands to install necessary Python libraries:
+---
 
-bash
-Copy
-Edit
+## 🔍 1. Accessing HPC & Setting Up Environment  
+
+### 💻 Step 1: Access HPC Terminal via JupyterHub  
+1. **Go to HPC**.  
+2. **Click CI Logon** and log in using your school account.  
+3. After logging in, open **your HPC Terminal** within JupyterLab.  
+
+✅ You’re now ready to set up your LLM environment!  
+
+---
+
+## 🔧 2. Installing Dependencies & Setting Up Hugging Face  
+
+### 💻 Step 2: Install Essential Libraries  
+Open the **HPC Terminal** and run the following commands to install necessary Python libraries:  
+
+```bash
 pip install --user transformers torch pandas
+```
 ▶ Run the command and wait for the installation to complete.
 
 ✅ Now you have installed Hugging Face Transformers, Torch, and Pandas for working with LLMs!
@@ -59,9 +67,8 @@ Predicted Output: "blue because of the way light scatters."
 
 🔧 5. Hands-on: Using a Pre-Trained LLM on HPC
 💻 Step 3: Open a Jupyter Notebook
-1️⃣ Navigate to JupyterLab on HPC.
-2️⃣ Inside the Jupyter Notebook interface, create a new Python 3 (ipykernel) notebook.
-
+Navigate to JupyterLab on HPC.
+Inside the Jupyter Notebook interface, create a new Python 3 (ipykernel) notebook.
 📚 Step 4: Import Required Libraries
 Copy and paste the following code into a new code cell in Jupyter Notebook:
 
@@ -135,10 +142,9 @@ print("Generated text saved successfully!")
 ▶ Run the code to save the generated text.
 
 📂 Step 8: Download the File to Your Local Machine
-1️⃣ Go to JupyterLab in your browser.
-2️⃣ Find the file "generated_text.txt" in the working directory.
-3️⃣ Right-click the file and select Download.
-
+Go to JupyterLab in your browser.
+Find the file "generated_text.txt" in the working directory.
+Right-click the file and select Download.
 ✅ The generated text is now saved locally on your computer! 🎉
 
 🎯 8. Wrap-Up & Next Steps
@@ -160,5 +166,3 @@ print("Generated text saved successfully!")
 📌 [Stanford CS224N: NLP with Deep Learning](http://web.stanford.edu/class/cs224n/) – Stanford’s NLP course for understanding LLMs.
 
 🎉 Keep exploring AI on HPC, and see you at the next workshop! 🚀
-
-This version now integrates HPC, JupyterLab, and handling LLMs at scale, making it more aligned with the HPC-based workshop format you wanted! 🚀 Let me know if you need any tweaks!
