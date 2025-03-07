@@ -92,7 +92,9 @@ print("Generated Answer:", generated_text)
 
 Now that you have learned how to retrieve and generate responses using RAG, try this challenge on your own!
 
-🔹 Modify the query to ask about a different topic, such as climate change, machine learning, or the history of AI.🔹 Run the code and analyze how the retrieved documents influence the generated response.🔹 Experiment by changing the model parameters (e.g., max_length) to see how the output changes.
+1️⃣ Modify the query to ask about a different topic, such as climate change, machine learning, or the history of AI.    
+2️⃣ Run the code and analyze how the retrieved documents influence the generated response.    
+3️⃣ Experiment by changing the model parameters (e.g., max_length) to see how the output changes.
 
 📌 Bonus Challenge: Try integrating a different retrieval dataset from Hugging Face and see how it impacts the performance! 🚀
 
