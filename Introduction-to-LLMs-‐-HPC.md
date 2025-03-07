@@ -28,7 +28,7 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ## 🔥 1. Getting Started: Accessing HPC via JupyterLab
 ### 🖥️ Step 1: Log in to CSUSB HPC
-1️⃣ Open a web browser and go to [[CSUSB HPC Portal](https://hpc.csusb.edu/)](https://hpc.csusb.edu)  
+1️⃣ Open a web browser and go to [CSUSB HPC Portal](https://hpc.csusb.edu/)  
 2️⃣ Click **CI Logon** and use your school credentials to sign in  
 3️⃣ Once logged in, find and **click on JupyterHub**
 4️⃣ **Launch JupyterLab** by selecting the latest available version
@@ -151,9 +151,9 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 ---
 
 ## 🔗 Additional Resources 📚
-- [[CSUSB HPC Documentation](https://hpc.csusb.edu/docs)](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
-- [[Hugging Face Transformers](https://huggingface.co/docs)](https://huggingface.co/docs) – Official guide for pre-trained AI models.
-- [[Kaggle Datasets](https://www.kaggle.com/datasets)](https://www.kaggle.com/datasets) – Find real-world datasets for AI projects.
-- [[Pandas Documentation](https://pandas.pydata.org/docs/)](https://pandas.pydata.org/docs/) – Learn how to handle structured data efficiently.
+- [CSUSB HPC Documentation](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
+- [Hugging Face Transformers](https://huggingface.co/docs) – Official guide for pre-trained AI models.
+- [Kaggle Datasets](https://www.kaggle.com/datasets) – Find real-world datasets for AI projects.
+- [Pandas Documentation](https://pandas.pydata.org/docs/) – Learn how to handle structured data efficiently.
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
