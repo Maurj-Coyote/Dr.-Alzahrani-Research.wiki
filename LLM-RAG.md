@@ -88,6 +88,14 @@ print("Generated Answer:", generated_text)
 📌 **Expected Output:**  
 - The model should generate a relevant and coherent answer about the process of photosynthesis based on the retrieved information.
 
+🏆 Exercise: Try It Yourself! 🎯
+
+Now that you have learned how to retrieve and generate responses using RAG, try this challenge on your own!
+
+🔹 Modify the query to ask about a different topic, such as climate change, machine learning, or the history of AI.🔹 Run the code and analyze how the retrieved documents influence the generated response.🔹 Experiment by changing the model parameters (e.g., max_length) to see how the output changes.
+
+📌 Bonus Challenge: Try integrating a different retrieval dataset from Hugging Face and see how it impacts the performance! 🚀
+
 ---
 
 ## 🎯 **4. Wrap-Up & Next Steps**  
