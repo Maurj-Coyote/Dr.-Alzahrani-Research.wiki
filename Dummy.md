@@ -177,6 +177,8 @@ plt.show()
 ▶ Click **Run** (▶) and check the output.
 
 ✅ **You should see a distribution of app categories.**
+![image](https://github.com/user-attachments/assets/b1d73377-5b32-46de-9a8d-a38376673770)
+
 
 ---
 
