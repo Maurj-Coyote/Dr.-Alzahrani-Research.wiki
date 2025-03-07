@@ -88,7 +88,11 @@ ls -lh
 
 ## 📚 **4: Load and Preprocess the Dataset in Jupyter Notebook**
 
-### Step 3: Load the Dataset into a Pandas DataFrame
+### Step 3: Load the Dataset into a Pandas DataFrame    
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+
 ```python
 import pandas as pd  # Pandas helps us handle structured data
 
@@ -102,7 +106,11 @@ playstore_df.head()
 
 ✅ **You should now see your dataset displayed!** 🎉
 
-### Step 4: Clean and Prepare Data for RAG
+### Step 4: Clean and Prepare Data for RAG    
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+
 ```python
 # Check for missing values
 print(playstore_df.isnull().sum())
@@ -122,14 +130,22 @@ playstore_df.head()
 
 ## 🤖 **5. Implementing Retrieval-Augmented Generation (RAG)**
 
-### Step 5: Install and Import Required Libraries
+### Step 5: Install and Import Required Libraries    
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+
 ```python
 from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
 import faiss
 ```
 ▶ Click **Run** (▶) to import the libraries.
 
-### Step 6: Load a Pre-Trained RAG Model
+### Step 6: Load a Pre-Trained RAG Model    
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+
 ```python
 # Load RAG model and retriever
 tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
@@ -138,7 +154,11 @@ model = pipeline("text-generation", model="gpt2")
 ```
 ▶ Click **Run** (▶) to load the pre-trained model.
 
-### Step 7: Define Query and Retrieve Information
+### Step 7: Define Query and Retrieve Information    
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+
 ```python
 query = "What are the top categories in Google Playstore?"
 input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
@@ -146,7 +166,11 @@ retrieved_docs = None  # Retrieval disabled due to retriever removal
 ```
 ▶ Click **Run** (▶) to retrieve information.
 
-### Step 8: Generate a Response
+### Step 8: Generate a Response    
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+
 ```python
 # Generate response based on retrieved documents
 generated_output = model(query, max_length=100, truncation=True)[0]['generated_text']
@@ -161,7 +185,11 @@ print("Generated Answer:", generated_output)
 
 ## 📊 **6: Analyzing Retrieval Efficiency**
 
-### Step 9: Visualizing Retrieval Success Rate
+### Step 9: Visualizing Retrieval Success Rate    
+1️⃣ Click **+ Code** in the top left to add a new code cell.  
+2️⃣ Copy and paste the following code into the new code cell.  
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+
 ```python
 import matplotlib.pyplot as plt
 import seaborn as sns
