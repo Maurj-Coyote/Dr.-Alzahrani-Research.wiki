@@ -49,20 +49,14 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 1️⃣ Open your browser and go to **[Google Colab](https://colab.research.google.com/)**.  
 2️⃣ Click **+ New notebook**.  
 
-### 💾 **Step 2: Install the Hugging Face Library**  
-```python
-!pip install transformers faiss-cpu  # Install Hugging Face and FAISS for RAG
-```
-▶ Click **Run** (▶) to install the libraries.
-
-### 📚 **Step 3: Import Required Libraries**  
+### 📚 **Step 2: Import Required Libraries**  
 ```python
 from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
 import faiss
 ```
 ▶ Click **Run** (▶) to import the libraries.
 
-### 🧠 **Step 4: Load a Pre-Trained RAG Model**  
+### 🧠 **Step 3: Load a Pre-Trained RAG Model**  
 ```python
 # Load RAG model and retriever
 tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
@@ -71,7 +65,7 @@ model = RagSequenceForGeneration.from_pretrained("facebook/rag-sequence-nq")
 ```
 ▶ Click **Run** (▶) to load the pre-trained RAG model.
 
-### 📚 **Step 5: Prepare a Query and Retrieve Information**  
+### 📚 **Step 4: Prepare a Query and Retrieve Information**  
 ```python
 # Define the query
 query = "What is the process of photosynthesis?"
@@ -82,7 +76,7 @@ retrieved_docs = retriever(input_dict['input_ids'], return_tensors="pt")
 ```
 ▶ Click **Run** (▶) to retrieve documents related to the query.
 
-### ✨ **Step 6: Generate a Response Using the Retrieved Documents**  
+### ✨ **Step 5: Generate a Response Using the Retrieved Documents**  
 ```python
 # Generate the response based on the retrieved documents
 generated_output = model.generate(input_ids=input_dict['input_ids'], context_input_ids=retrieved_docs['context_input_ids'])
