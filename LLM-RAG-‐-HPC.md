@@ -221,7 +221,7 @@ plt.show()
 
 🚀 **Next Workshop:** [🔍 Ethical AI & Future Trends](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-ethical-ai)  
 
-🔗 **Additional Resources:**
+🔗 **Additional Resources📚:**
 - [CSUSB HPC Guide](https://csusb.edu/hpc) – Official documentation on CSUSB HPC setup, job scheduling, and best practices.  
 - [Hugging Face RAG Documentation](https://huggingface.co/docs/transformers/model_doc/rag) – A detailed guide on Hugging Face’s RAG models, tokenizer, retriever, and generation methods.  
 - [Facebook AI’s FAISS Library](https://faiss.ai/) – Learn how FAISS enables large-scale similarity search in high-dimensional spaces.  
