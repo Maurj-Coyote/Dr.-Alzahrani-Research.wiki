@@ -25,9 +25,9 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 - ✅ Search engines predicting your queries 🔍  
 - ✅ AI-generated stories and essays 📖  
 
-<img src="https://community.aws/_next/image?url=https%3A%2F%2Fcommunity.aws%2Fraw-post-images%2Fposts%2Fhow-to-choose-your-llm%2Fimages%2Ffig_02.png%3FimgSize%3D1222x666&w=1080&q=75" alt="Self-Service System" width="500">
+<img src="https://miro.medium.com/v2/resize:fit:2000/1*NJktkZVJbpG0nvGuU2AI5Q.png" alt="Self-Service System" width="500">
 
-📌 Image Source: <a href="https://community.aws/content/2drbW2KPNRFhIS7Uz2hrtPFHNpl/how-to-choose-your-llm" target="_blank">How To Choose Your LLM</a>  
+📌 Image Source: <a href="https://medium.com/data-science-at-microsoft/how-large-language-models-work-91c362f5b78f" target="_blank">How Large Language Models work</a>  
 
 ---
 
