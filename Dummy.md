@@ -11,7 +11,7 @@
 ✅ Basics of **LLMs** and how they generate text ✍️  
 ✅ How to run **pre-trained LLMs on HPC** for faster processing ⏩  
 ✅ Using **Hugging Face Transformers** for text generation and QA  
-✅ Running **batch jobs** for LLM processing on **HPC clusters** ⚡  
+✅ Working with a **Kaggle dataset** for real-world applications 📊  
 
 ---
 
@@ -21,7 +21,6 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 - **Parallelizing workloads** for faster execution ⚡
 - **Providing GPU acceleration** to handle large-scale deep learning models 🎮
 - **Handling large datasets** efficiently 📊
-- **Allowing batch processing** for automating multiple AI tasks 🏗️
 
 💡 *Think: What AI tasks can benefit from HPC? Jot down your ideas! 📝*
 
@@ -36,97 +35,84 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ✅ **Success!** You are now inside your HPC environment. 🎉
 
-### 💻 Step 2: Open a Terminal in JupyterLab
-To run commands, you need a **Terminal**:
-1️⃣ In **JupyterLab**, look at the left-hand sidebar. Click on the **Launcher (a + icon)** if it’s not already open.  
-2️⃣ Scroll down until you see the **Terminal** icon under “Other.” Click on it to open a new terminal window.  
-3️⃣ A new terminal will appear, ready for you to enter commands.  
-
-✅ **Success!** Your HPC terminal is open and ready for commands.
-
 ---
 
 ## 🔧 2. Setting Up Dependencies & Environment
-### 📁 Step 3: Install Required Libraries
+### 📁 Step 2: Install Required Libraries
 Now that you have your **HPC terminal** open, you need to install some essential libraries. Run the following command inside the **terminal**:
 ```bash
-pip install --user transformers torch accelerate
+pip install --user transformers torch accelerate pandas kaggle
 ```
-✅ **Success!** Libraries installed for running LLMs. 🎉
+✅ **Success!** Libraries installed for running LLMs and working with datasets. 🎉
 
 ---
 
-## 🏗️ 3. Running a Pre-Trained LLM on HPC
-### 🤖 Step 4: Import Libraries in a Jupyter Notebook
-1️⃣ In **JupyterLab**, click on **Launcher (a + icon)** in the left sidebar.  
-2️⃣ Under **Notebook**, select **Python 3 (ipykernel)** to create a new notebook.  
-3️⃣ In the first cell, paste the following code and run it:
+## 📊 3. Loading a Kaggle Dataset
+### 💾 Step 3: Configure [Kaggle](https://www.kaggle.com/) API & Download Data
+1️⃣ In your **HPC Terminal**, create a **Kaggle API key** if you haven't already:
+   - Go to [Kaggle](https://www.kaggle.com/) and log in.
+   - Click on your profile picture > **Account**.
+   - Scroll down to **API** and click **Create New API Token**.
+   - A `kaggle.json` file will be downloaded.
+
+2️⃣ Move `kaggle.json` to the correct location:
+```bash
+mkdir -p ~/.kaggle
+mv ~/Downloads/kaggle.json ~/.kaggle/
+chmod 600 ~/.kaggle/kaggle.json
+```
+
+3️⃣ Download a dataset (for example, the **Google Playstore Apps dataset**):
+```bash
+kaggle datasets download -d gauthamp10/google-playstore-apps -p ~/playstore_data
+unzip ~/playstore_data/google-playstore-apps.zip -d ~/playstore_data
+```
+✅ **Success!** Dataset downloaded and ready for analysis. 🎉
+
+---
+
+## 🤖 4. Running a Pre-Trained LLM on HPC
+### 🏗️ Step 4: Load Dataset into Jupyter Notebook
+1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
+2️⃣ In the first code cell, run:
+```python
+import pandas as pd
+
+# Load dataset
+playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
+
+# Display the first few rows
+playstore_df.head()
+```
+✅ **Success!** Dataset is now loaded into your notebook.
+
+---
+
+### ✍️ Step 5: Text Generation with GPT-2
+Now, let’s generate some AI-based text:
 ```python
 from transformers import pipeline
-```
-✅ **Success!** Hugging Face Transformers is now available. 🎉
 
-### 📝 Step 5: Load a Pre-Trained Model
-In the next **code cell**, paste and run:
-```python
 generator = pipeline('text-generation', model='gpt2')
-```
-
-✅ **Success!** Model is now ready for inference.
-
-### ✍️ Step 6: Generate Text Using GPT-2
-In another new **code cell**, paste and run:
-```python
 output = generator("Once upon a time, in a futuristic city,", max_length=100)
 print(output[0]['generated_text'])
 ```
 📌 **Expected Output:** A short AI-generated futuristic story! 📖
 
-💡 **Challenge:** Try modifying the prompt to see different outputs.
+💡 **Challenge:** Modify the prompt to experiment with different outputs.
 
 ---
 
-## 🎯 4. Running LLMs on HPC as Batch Jobs
-If you need to **process multiple text prompts or questions**, submitting a **batch job** allows your commands to run in the background.
-
-### 🏗️ Step 7: Create a Batch Script
-Go back to the **HPC Terminal** and create a script:
-```bash
-touch llm_batch.sh
-nano llm_batch.sh
+### 🤔 Step 6: Analyze App Descriptions with GPT-2
+Let’s generate additional insights from the dataset:
+```python
+sample_text = playstore_df['App'].sample(1).values[0] + " is an app that "
+output = generator(sample_text, max_length=50)
+print(output[0]['generated_text'])
 ```
-Paste this inside:
-```bash
-#!/bin/bash
-#SBATCH --job-name=llm_job
-#SBATCH --output=llm_output.txt
+📌 **Expected Output:** AI-generated completion for app descriptions!
 
-module load python/3.8
-pip install --user transformers torch accelerate
-
-python -c "
-from transformers import pipeline;
-generator = pipeline('text-generation', model='gpt2');
-print(generator('AI is changing the world by', max_length=100))
-"
-```
-Save and exit (CTRL+X, then Y, then ENTER).
-
-### 🚀 Step 8: Submit the Job
-Run the script with:
-```bash
-sbatch llm_batch.sh
-```
-✅ **Success!** Your LLM job will now run in the background on HPC.
-
-To check the status:
-```bash
-squeue -u $USER
-```
-To see results:
-```bash
-cat llm_output.txt
-```
+💡 **Challenge:** Try generating product descriptions based on real app data.
 
 ---
 
@@ -134,18 +120,18 @@ cat llm_output.txt
 🎉 Congratulations! You learned how to:
 - ✅ Access **HPC & JupyterLab** 🖥️
 - ✅ Install **LLM dependencies on HPC** 🔧
+- ✅ Download and analyze **Kaggle datasets** 📊
 - ✅ Use **GPT-2 for text generation** ✍️
-- ✅ Use **RoBERTa for question-answering** 💡
-- ✅ Run **batch jobs for efficient LLM execution** ⚡
+- ✅ Apply AI to real-world app descriptions 🏗️
 
-🚀 **Next Workshop:** Training Custom LLMs on HPC!
+🚀 **Next Workshop:** Fine-tuning Custom LLMs on HPC!
 
 ---
 
 ## 🔗 Additional Resources 📚
 - [[CSUSB HPC Documentation](https://hpc.csusb.edu/docs)](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
 - [[Hugging Face Transformers](https://huggingface.co/docs)](https://huggingface.co/docs) – Official guide for pre-trained AI models.
-- [[Python for HPC](https://docs.python.org/3/library/multiprocessing.html)](https://docs.python.org/3/library/multiprocessing.html) – Learn parallel processing in Python.
-- [[HPC Batch Jobs](https://slurm.schedmd.com/documentation.html)](https://slurm.schedmd.com/documentation.html) – Guide to SLURM for job scheduling.
+- [[Kaggle Datasets](https://www.kaggle.com/datasets)](https://www.kaggle.com/datasets) – Find real-world datasets for AI projects.
+- [[Pandas Documentation](https://pandas.pydata.org/docs/)](https://pandas.pydata.org/docs/) – Learn how to handle structured data efficiently.
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
