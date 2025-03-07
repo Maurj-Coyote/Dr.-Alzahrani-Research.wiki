@@ -31,15 +31,15 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 ### 🖥️ Step 1: Log in to CSUSB HPC
 1️⃣ Open a web browser and go to [[CSUSB HPC Portal](https://hpc.csusb.edu/)](https://hpc.csusb.edu)  
 2️⃣ Click **CI Logon** and use your school credentials to sign in  
-3️⃣ Once logged in, find and **click on JupyterHub**
+3️⃣ Once logged in, find and **click on JupyterHub**   
 4️⃣ **Launch JupyterLab** by selecting the latest available version
 
 ✅ **Success!** You are now inside your HPC environment. 🎉
 
 ### 💻 Step 2: Open a Terminal in JupyterLab
-To run commands, you need a **Terminal**:
-1️⃣ In **JupyterLab**, look at the left-hand sidebar. Click on the **Launcher (a + icon)** if it’s not already open.  
-2️⃣ Scroll down until you see the **Terminal** icon under “Other.” Click on it to open a new terminal window.  
+To run commands, you need a **Terminal**:   
+1️⃣ In **JupyterLab**, look at the top-left of the page. Click on the **File**.  
+2️⃣ Scroll down until you see the **New Console for Notebook**. Click on it to open a new terminal window.  
 3️⃣ A new terminal will appear, ready for you to enter commands.  
 
 ✅ **Success!** Your HPC terminal is open and ready for commands.
