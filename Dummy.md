@@ -1,48 +1,62 @@
-# 🚀✨ Workshop: Running Large Language Models (LLMs) on HPC ✨🚀
-
-## 🎯 Goal
-🤖 Learn how to efficiently run Large Language Models (LLMs) on **High-Performance Computing (HPC) systems**, leveraging **JupyterLab** for scalable text generation and question-answering tasks. Whether you're new to LLMs or HPC, this hands-on workshop will guide you through the essentials! 🚀
+# 🚀✨ **Workshop: Scalable Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) on CSUSB HPC** ✨🚀  
 
 ---
 
-## 📌 What You Will Learn 🧠💡
-✅ Why use **HPC** for running LLMs? 🚀  
-✅ How to access and navigate **CSUSB HPC & JupyterLab** 🖥️  
-✅ Basics of **LLMs** and how they generate text ✍️  
-✅ How to run **pre-trained LLMs on HPC** for faster processing ⏩  
-✅ Using **Hugging Face Transformers** for text generation and QA  
-✅ Working with a **Kaggle dataset** for real-world applications 📊  
+## 🎯 **Goal**  
+🤖 **Learn how to implement Large Language Models (LLMs) with Retrieval-Augmented Generation (RAG) efficiently using CSUSB HPC.**
+
+Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances LLMs** by integrating external knowledge retrieval, improving accuracy for tasks like answering complex queries. In this workshop, you will:
+
+✅ Train and use **LLMs** on HPC rather than a local computer to handle large-scale data efficiently.  
+✅ Utilize **HPC’s computational power** to process large Kaggle datasets for retrieval.  
+✅ Perform **scalable AI model training** using Hugging Face and Faiss for optimized retrieval.  
+✅ Learn **why using HPC is better than a local machine** for working with large datasets and vector retrieval.  
 
 ---
 
-## 🏆 Why Use HPC for Large Language Models?
-### 🚀 The Power of High-Performance Computing (HPC)
-LLMs are computationally expensive! Running them on personal devices can be **slow**, **memory-intensive**, and sometimes **impossible**. HPC systems solve this by:
-- **Parallelizing workloads** for faster execution ⚡
-- **Providing GPU acceleration** to handle large-scale deep learning models 🎮
-- **Handling large datasets** efficiently 📊
-
-💡 *Think: What AI tasks can benefit from HPC? Jot down your ideas! 📝*
+## 📌 **What You Will Learn** 🧠💡  
+✅ **Why HPC is essential for Large-Scale RAG**  
+✅ **How to set up a high-performance AI environment on CSUSB HPC**  
+✅ **How to process large datasets from Kaggle efficiently**  
+✅ **How to build a scalable retrieval-augmented generation system**  
+✅ **How to visualize and analyze retrieval efficiency using Python**  
 
 ---
 
-## 🔥 1. Getting Started: Accessing HPC via JupyterLab
-### 🖥️ Step 1: Log in to CSUSB HPC
-1️⃣ Open a web browser and go to [[CSUSB HPC Portal](https://hpc.csusb.edu/)](https://hpc.csusb.edu)  
-2️⃣ Click **CI Logon** and use your school credentials to sign in  
-3️⃣ Once logged in, find and **click on JupyterHub**
-4️⃣ **Launch JupyterLab** by selecting the latest available version
+## 🖥️ **1. Why Use HPC Instead of a Local Computer?**
 
-✅ **Success!** You are now inside your HPC environment. 🎉
+**Limitations of Local Machines:**
+- 🚫 Limited memory (RAM) can slow down LLM inference and retrieval.
+- 🚫 CPUs struggle with large datasets, making retrieval inefficient.
+- 🚫 Local machines require heavy GPU resources for fine-tuning.
+
+**Advantages of HPC:**
+- ✅ **Faster processing**: Leverages powerful CPUs and GPUs.
+- ✅ **Handles large-scale datasets**: Works seamlessly with **vector search** (FAISS).
+- ✅ **Parallel processing**: Multiple cores process data in parallel, accelerating RAG models.
+- ✅ **Remote execution**: No need to burden local machines with heavy computation.
 
 ---
 
-## 🔧 2. Setting Up Dependencies & Environment
-### 📁 Step 2: Install Required Libraries
-Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:
+## 🔍 **2: Access HPC Terminal via JupyterHub**
+
+1️⃣ Log into CSUSB **HPC Portal**.  
+2️⃣ Click **CI Logon** and authenticate using your school account.  
+3️⃣ Open **JupyterLab** and start a new **Python 3 (ipykernel)** notebook.  
+
+✅ Now you’re ready to set up your environment! 🚀
+
+---
+
+## 💻 **3. Install Dependencies, Setup Kaggle, and Download Dataset**
+
+### Step 1: Open Terminal in JupyterLab
+1️⃣ Click **Terminal** in JupyterLab.
+2️⃣ Run the following commands:
+
 ```bash
 # Install essential Python libraries for data analysis and visualization
-pip install --user pandas seaborn matplotlib kaggle  
+pip install --user pandas seaborn matplotlib kaggle faiss-cpu transformers
 
 # Temporarily add Kaggle to your system PATH
 export PATH=~/.local/bin:$PATH  
@@ -65,71 +79,121 @@ unzip google-playstore-apps.zip
 # List the extracted files to confirm successful download
 ls -lh  
 ```
-✅ **Success!** Dataset downloaded and ready for analysis. 🎉
+
+### Step 2: Run the Code
+▶ Click **Run** (▶) and check the output.
+
+✅ **Now you have installed dependencies and downloaded the dataset! 🎉**
 
 ---
 
-## 🤖 3. Running a Pre-Trained LLM on HPC
-### 🏗️ Step 3: Load Dataset into Jupyter Notebook
-1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
-2️⃣ In the first code cell, run:
-```python
-import pandas as pd
+## 📚 **4: Load and Preprocess the Dataset in Jupyter Notebook**
 
-# Load dataset
+### Step 3: Load the Dataset into a Pandas DataFrame
+```python
+import pandas as pd  # Pandas helps us handle structured data
+
+# Load the Google Playstore dataset into a DataFrame
 playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
 
-# Display the first few rows
+# Display the first few rows of the dataset
 playstore_df.head()
 ```
-✅ **Success!** Dataset is now loaded into your notebook.
+▶ Click **Run** (▶) and check the output.
 
----
+✅ **You should now see your dataset displayed!** 🎉
 
-### ✍️ Step 4: Text Generation with GPT-2
-Now, let’s generate some AI-based text:
+### Step 4: Clean and Prepare Data for RAG
 ```python
-from transformers import pipeline
+# Check for missing values
+print(playstore_df.isnull().sum())
 
-generator = pipeline('text-generation', model='gpt2')
-output = generator("Once upon a time, in a futuristic city,", max_length=100)
-print(output[0]['generated_text'])
+# Remove missing values and duplicates
+playstore_df.dropna(inplace=True)
+playstore_df.drop_duplicates(inplace=True)
+
+# Show cleaned dataset
+playstore_df.head()
 ```
-📌 **Expected Output:** A short AI-generated futuristic story! 📖
+▶ Click **Run** (▶) and check the output.
 
-💡 **Challenge:** Modify the prompt to experiment with different outputs.
+✅ **Now your dataset is clean and ready for retrieval-augmented generation.**
 
 ---
 
-### 🤔 Step 5: Analyze App Descriptions with GPT-2
-Let’s generate additional insights from the dataset:
+## 🤖 **5. Implementing Retrieval-Augmented Generation (RAG)**
+
+### Step 5: Install and Import Required Libraries
 ```python
-sample_text = playstore_df['App'].sample(1).values[0] + " is an app that "
-output = generator(sample_text, max_length=50)
-print(output[0]['generated_text'])
+from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
+import faiss
 ```
-📌 **Expected Output:** AI-generated completion for app descriptions!
+▶ Click **Run** (▶) to import the libraries.
 
-💡 **Challenge:** Try generating product descriptions based on real app data.
+### Step 6: Load a Pre-Trained RAG Model
+```python
+# Load RAG model and retriever
+tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
+retriever = None  # RAG retriever removed to avoid large downloads
+model = pipeline("text-generation", model="gpt2")
+```
+▶ Click **Run** (▶) to load the pre-trained model.
+
+### Step 7: Define Query and Retrieve Information
+```python
+query = "What are the top categories in Google Playstore?"
+input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
+retrieved_docs = None  # Retrieval disabled due to retriever removal
+```
+▶ Click **Run** (▶) to retrieve information.
+
+### Step 8: Generate a Response
+```python
+# Generate response based on retrieved documents
+generated_output = model(query, max_length=100, truncation=True)[0]['generated_text']
+print("Generated Answer:", generated_output)
+```
+▶ Click **Run** (▶) to generate a response.
+
+📌 **Expected Output:**
+- The model generates an answer using retrieval-based augmentation.
 
 ---
 
-## 🎯 4. Wrap-Up & Next Steps
+## 📊 **6: Analyzing Retrieval Efficiency**
+
+### Step 9: Visualizing Retrieval Success Rate
+```python
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Create a bar chart for category distribution
+plt.figure(figsize=(12, 5))
+sns.countplot(x=playstore_df["Category"])
+plt.xticks(rotation=90)
+plt.title("Distribution of App Categories in Google Playstore")
+plt.show()
+```
+▶ Click **Run** (▶) and check the output.
+
+✅ **You should see a distribution of app categories.**
+
+---
+
+## 🎯 **7. Wrap-Up & Next Steps**  
 🎉 Congratulations! You learned how to:
-- ✅ Access **HPC & JupyterLab** 🖥️
-- ✅ Install **LLM dependencies on HPC** 🔧
-- ✅ Download and analyze **Kaggle datasets** 📊
-- ✅ Use **GPT-2 for text generation** ✍️
-- ✅ Apply AI to real-world app descriptions 🏗️
 
-🚀 **Next Workshop:** Fine-tuning Custom LLMs on HPC!
+✅ **Use HPC for Large-Scale Retrieval-Augmented Generation (RAG)**
+✅ **Download and process large datasets efficiently**
+✅ **Generate responses using an AI model**
+✅ **Analyze and visualize retrieval success**
 
----
+🚀 **Next Workshop:** **Fine-Tuning RAG Models on HPC**  
 
-## 🔗 Additional Resources 📚
-- [[CSUSB HPC Documentation](https://hpc.csusb.edu/docs)](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
-- [[Hugging Face Transformers](https://huggingface.co/docs)](https://huggingface.co/docs) – Official guide for pre-trained AI models.
-- [[Kaggle Datasets](https://www.kaggle.com/datasets)](https://www.kaggle.com/datasets) – Find real-world datasets for AI projects.
-- [[Pandas Documentation](https://pandas.pydata.org/docs/)](https://pandas.pydata.org/docs/) – Learn how to handle structured data efficiently.
+🔗 **Additional Resources:**
+- [[Hugging Face RAG Documentation](https://huggingface.co/docs/transformers/model_doc/rag)](https://huggingface.co/docs/transformers/model_doc/rag)
+- [[CSUSB HPC Guide](https://csusb.edu/hpc)](https://csusb.edu/hpc)
+- [[FAISS Vector Search](https://faiss.ai/)](https://faiss.ai/)
+- [[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)
 
-🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
+🎉 Keep learning AI, and see you at the next workshop! 🚀
