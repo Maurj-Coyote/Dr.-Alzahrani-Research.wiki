@@ -128,10 +128,11 @@ print("Answer:", result['answer'])
 🚀 **Next Workshop:** 🤖 Introduction to LLMs & 🔍 Retrieval-Augmented Generation (RAG)
 
 🔗 Additional AI Resources 📚
-Hugging Face Transformers Documentation – Learn how to use pre-trained LLMs with Hugging Face.
-[Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
-[OpenAI GPT Models](https://platform.openai.com/docs/) – Official documentation for GPT models, including usage examples.
-Deep Learning with Python – Francois Chollet – A great book on deep learning fundamentals.
+
+Hugging Face Transformers Documentation – Learn how to use pre-trained LLMs with Hugging Face.    
+[Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.    
+[OpenAI GPT Models](https://platform.openai.com/docs/) – Official documentation for GPT models, including usage examples.    
+Deep Learning with Python – Francois Chollet – A great book on deep learning fundamentals.    
 [Stanford CS224N: Natural Language Processing with Deep Learning](http://web.stanford.edu/class/cs224n/) – Stanford's NLP course for understanding LLMs in-depth.
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
