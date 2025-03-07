@@ -39,7 +39,8 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ## 🔧 2. Setting Up Dependencies & Environment
 ### 📁 Step 2: Install Required Libraries
-Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:
+Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 ```bash
 # Install essential Python libraries for data analysis and visualization
 pip install --user pandas seaborn matplotlib kaggle  
