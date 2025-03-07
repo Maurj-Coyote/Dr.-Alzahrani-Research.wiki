@@ -38,6 +38,10 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 2️⃣ **Augmentation:** The retrieved data is passed as context to the LLM.  
 3️⃣ **Generation:** The LLM generates a response based on the retrieved information.  
 
+<img src="https://assets-160c6.kxcdn.com/wp-content/uploads/2024/07/Selfservice-System-de-en.jpg" alt="Self-Service System" width="500">
+
+📌 Image Source: <a href="https://blog.seeburger.com/learning-is-a-lifelong-task-also-for-ai-language-models/" target="_blank">Learning Is a Lifelong Task– Also for AI Language Models?</a>  
+
 📌 **Example:**  
 - If you ask about a recent scientific breakthrough, RAG can retrieve research papers or trusted sources before forming an answer.  
 
