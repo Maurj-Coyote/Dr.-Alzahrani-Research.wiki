@@ -54,24 +54,10 @@ pip install --user transformers torch accelerate
 ```
 ✅ **Success!** Libraries installed for running LLMs. 🎉
 
-### ⚡ Step 4: Allocate Resources for LLMs
-Since LLMs require significant resources, you need to request a **GPU** for faster inference.
-- **If using the HPC Terminal (Recommended)**, enter:
-  ```bash
-  salloc --partition=gpu --gres=gpu:1 --time=2:00:00
-  ```
-- **If using Jupyter Notebook**, prefix the command with `!` to run it as a shell command:
-  ```python
-  !salloc --partition=gpu --gres=gpu:1 --time=2:00:00
-  ```
-💡 This command allocates **1 GPU** for 2 hours. If you need more time or a different partition, adjust accordingly.
-
-✅ **Success!** You now have a GPU allocated for your HPC session.
-
 ---
 
 ## 🏗️ 3. Running a Pre-Trained LLM on HPC
-### 🤖 Step 5: Import Libraries in a Jupyter Notebook
+### 🤖 Step 4: Import Libraries in a Jupyter Notebook
 1️⃣ In **JupyterLab**, click on **Launcher (a + icon)** in the left sidebar.  
 2️⃣ Under **Notebook**, select **Python 3 (ipykernel)** to create a new notebook.  
 3️⃣ In the first cell, paste the following code and run it:
@@ -80,7 +66,7 @@ from transformers import pipeline
 ```
 ✅ **Success!** Hugging Face Transformers is now available. 🎉
 
-### 📝 Step 6: Load a Pre-Trained Model
+### 📝 Step 5: Load a Pre-Trained Model
 In the next **code cell**, paste and run:
 ```python
 generator = pipeline('text-generation', model='gpt2')
@@ -88,7 +74,7 @@ generator = pipeline('text-generation', model='gpt2')
 
 ✅ **Success!** Model is now ready for inference.
 
-### ✍️ Step 7: Generate Text Using GPT-2
+### ✍️ Step 6: Generate Text Using GPT-2
 In another new **code cell**, paste and run:
 ```python
 output = generator("Once upon a time, in a futuristic city,", max_length=100)
@@ -100,7 +86,51 @@ print(output[0]['generated_text'])
 
 ---
 
-## 🎯 6. Wrap-Up & Next Steps
+## 🎯 4. Running LLMs on HPC as Batch Jobs
+If you need to **process multiple text prompts or questions**, submitting a **batch job** allows your commands to run in the background.
+
+### 🏗️ Step 7: Create a Batch Script
+Go back to the **HPC Terminal** and create a script:
+```bash
+touch llm_batch.sh
+nano llm_batch.sh
+```
+Paste this inside:
+```bash
+#!/bin/bash
+#SBATCH --job-name=llm_job
+#SBATCH --output=llm_output.txt
+
+module load python/3.8
+pip install --user transformers torch accelerate
+
+python -c "
+from transformers import pipeline;
+generator = pipeline('text-generation', model='gpt2');
+print(generator('AI is changing the world by', max_length=100))
+"
+```
+Save and exit (CTRL+X, then Y, then ENTER).
+
+### 🚀 Step 8: Submit the Job
+Run the script with:
+```bash
+sbatch llm_batch.sh
+```
+✅ **Success!** Your LLM job will now run in the background on HPC.
+
+To check the status:
+```bash
+squeue -u $USER
+```
+To see results:
+```bash
+cat llm_output.txt
+```
+
+---
+
+## 🎯 5. Wrap-Up & Next Steps
 🎉 Congratulations! You learned how to:
 - ✅ Access **HPC & JupyterLab** 🖥️
 - ✅ Install **LLM dependencies on HPC** 🔧
