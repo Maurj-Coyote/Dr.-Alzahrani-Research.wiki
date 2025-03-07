@@ -102,6 +102,8 @@ Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-
 
 ▶ Click **Run** (▶) to install the required packages.
 
+These dependencies are not pre-loaded in google colab and need to be explicitly installed. 
+
 Then, import the necessary libraries:
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
