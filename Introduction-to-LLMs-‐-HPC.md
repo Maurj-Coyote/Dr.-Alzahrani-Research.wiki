@@ -1,39 +1,31 @@
-# 🚀✨ Workshop: Introduction to Large Language Models (LLMs) on HPC ✨🚀  
+🚀✨ Workshop: Introduction to Large Language Models (LLMs) on HPC ✨🚀
+🎯 Goal
+🤖 Understand what a Large Language Model (LLM) is and how it can be used for text generation, question answering, and more, using HPC and JupyterLab. No prior experience needed—just bring your curiosity! 🚀
 
-## 🎯 Goal  
-🤖 Understand what a **Large Language Model (LLM)** is and how it can be used for text generation, question answering, and more, using **HPC and JupyterLab**. No prior experience needed—just bring your curiosity! 🚀  
+📌 What You Will Learn 🧠💡
+✅ How to access and navigate CSUSB HPC & JupyterLab 🖥️
+✅ What is a Large Language Model (LLM)? 📚
+✅ How LLMs work and generate text ✍️
+✅ How to use pre-trained LLMs for text generation and question answering 🤖
+✅ Hands-on coding with HPC for high-performance AI tasks 🚀
+✅ Basics of Hugging Face Transformers for working with LLMs
 
----
+🔍 1. Accessing HPC & Setting Up Environment
+💻 Step 1: Access HPC Terminal via JupyterHub
+1️⃣ Go to HPC.
+2️⃣ Click CI Logon and log in using your school account.
+3️⃣ After logging in, open your HPC Terminal within JupyterLab.
 
-## 📌 What You Will Learn 🧠💡  
-✅ How to access and navigate **CSUSB HPC & JupyterLab** 🖥️  
-✅ What is a **Large Language Model (LLM)?** 📚  
-✅ How LLMs work and generate text ✍️  
-✅ How to use **pre-trained LLMs** for text generation and question answering 🤖  
-✅ Hands-on coding with **HPC for high-performance AI tasks** 🚀  
-✅ Basics of **Hugging Face Transformers** for working with LLMs  
+✅ You’re now ready to set up your LLM environment!
 
----
+🔧 2. Installing Dependencies & Setting Up Hugging Face
+💻 Step 2: Install Essential Libraries
+Open the HPC Terminal and run the following command to install necessary Python libraries:
 
-## 🔍 1. Accessing HPC & Setting Up Environment  
-
-### 💻 Step 1: Access HPC Terminal via JupyterHub  
-1. **Go to HPC**.  
-2. **Click CI Logon** and log in using your school account.  
-3. After logging in, open **your HPC Terminal** within JupyterLab.  
-
-✅ You’re now ready to set up your LLM environment!  
-
----
-
-## 🔧 2. Installing Dependencies & Setting Up Hugging Face  
-
-### 💻 Step 2: Install Essential Libraries  
-Open the **HPC Terminal** and run the following commands to install necessary Python libraries:  
-
-```bash
+bash
+Copy
+Edit
 pip install --user transformers torch pandas
-```
 ▶ Run the command and wait for the installation to complete.
 
 ✅ Now you have installed Hugging Face Transformers, Torch, and Pandas for working with LLMs!
@@ -67,8 +59,9 @@ Predicted Output: "blue because of the way light scatters."
 
 🔧 5. Hands-on: Using a Pre-Trained LLM on HPC
 💻 Step 3: Open a Jupyter Notebook
-Navigate to JupyterLab on HPC.
-Inside the Jupyter Notebook interface, create a new Python 3 (ipykernel) notebook.
+1️⃣ Navigate to JupyterLab on HPC.
+2️⃣ Inside the Jupyter Notebook interface, create a new Python 3 (ipykernel) notebook.
+
 📚 Step 4: Import Required Libraries
 Copy and paste the following code into a new code cell in Jupyter Notebook:
 
@@ -76,7 +69,7 @@ python
 Copy
 Edit
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
-▶ Run the code (Click the play button ▶).
+▶ Run the code.
 
 🧠 Step 5: Load a Pre-Trained LLM
 💡 We will use GPT-2, a popular model that generates human-like text.
@@ -142,9 +135,10 @@ print("Generated text saved successfully!")
 ▶ Run the code to save the generated text.
 
 📂 Step 8: Download the File to Your Local Machine
-Go to JupyterLab in your browser.
-Find the file "generated_text.txt" in the working directory.
-Right-click the file and select Download.
+1️⃣ Go to JupyterLab in your browser.
+2️⃣ Find the file "generated_text.txt" in the working directory.
+3️⃣ Right-click the file and select Download.
+
 ✅ The generated text is now saved locally on your computer! 🎉
 
 🎯 8. Wrap-Up & Next Steps
@@ -160,9 +154,9 @@ Right-click the file and select Download.
 
 🔗 Additional AI & HPC Resources 📚
 📌 CSUSB HPC Guide – Learn more about HPC & JupyterLab.
-📌 [Hugging Face Transformers Documentation](https://huggingface.co/docs) – Learn to use pre-trained LLMs.
-📌 [Google Colab Guide](https://colab.research.google.com/) – Cloud-based Jupyter Notebook for AI experiments.
-📌 [Deep Learning with Python – Francois Chollet](https://www.amazon.com/dp/1617294438) – A great book on deep learning fundamentals.
-📌 [Stanford CS224N: NLP with Deep Learning](http://web.stanford.edu/class/cs224n/) – Stanford’s NLP course for understanding LLMs.
+📌 Hugging Face Transformers Documentation – Learn to use pre-trained LLMs.
+📌 Google Colab Guide – Cloud-based Jupyter Notebook for AI experiments.
+📌 Deep Learning with Python – Francois Chollet – A great book on deep learning fundamentals.
+📌 Stanford CS224N: NLP with Deep Learning – Stanford’s NLP course for understanding LLMs.
 
 🎉 Keep exploring AI on HPC, and see you at the next workshop! 🚀
