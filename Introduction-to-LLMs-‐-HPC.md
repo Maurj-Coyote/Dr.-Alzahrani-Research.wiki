@@ -11,7 +11,7 @@
 ✅ Basics of **LLMs** and how they generate text ✍️  
 ✅ How to run **pre-trained LLMs on HPC** for faster processing ⏩  
 ✅ Using **Hugging Face Transformers** for text generation and QA  
-✅ Running **batch jobs** for LLM processing on **HPC clusters** ⚡  
+✅ Working with a **Kaggle dataset** for real-world applications 📊  
 
 ---
 
@@ -21,7 +21,6 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 - **Parallelizing workloads** for faster execution ⚡
 - **Providing GPU acceleration** to handle large-scale deep learning models 🎮
 - **Handling large datasets** efficiently 📊
-- **Allowing batch processing** for automating multiple AI tasks 🏗️
 
 💡 *Think: What AI tasks can benefit from HPC? Jot down your ideas! 📝*
 
@@ -29,158 +28,132 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ## 🔥 1. Getting Started: Accessing HPC via JupyterLab
 ### 🖥️ Step 1: Log in to CSUSB HPC
-1️⃣ Open a web browser and go to [CSUSB HPC Portal](https://hpc.csusb.edu/)    
+1️⃣ Open a web browser and go to [[CSUSB HPC Portal](https://hpc.csusb.edu/)](https://hpc.csusb.edu)  
 2️⃣ Click **CI Logon** and use your school credentials to sign in  
-3️⃣ Once logged in, find and **click on JupyterHub**   
+3️⃣ Once logged in, find and **click on JupyterHub**
 4️⃣ **Launch JupyterLab** by selecting the latest available version
 
 ✅ **Success!** You are now inside your HPC environment. 🎉
 
-### 💻 Step 2: Open a Terminal in JupyterLab
-To run commands, you need a **Terminal**:   
-1️⃣ In **JupyterLab**, look at the top-left of the page. Click on the **File**.  
-2️⃣ Scroll down until you see the **New Console for Notebook**. Click on it to open a new terminal window.  
-3️⃣ A new terminal will appear, ready for you to enter commands.  
-
-✅ **Success!** Your HPC terminal is open and ready for commands.
-
 ---
 
 ## 🔧 2. Setting Up Dependencies & Environment
-### 📁 Step 3: Install Required Libraries
-Now that you have your **HPC terminal** open, you need to install some essential libraries. Run the following command inside the **terminal**:
+### 📁 Step 2: Install Required Libraries
+Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:
 ```bash
-pip install --user transformers torch accelerate
-```
-✅ **Success!** Libraries installed for running LLMs. 🎉
+# Install essential Python libraries for data analysis and visualization
+pip install --user pandas seaborn matplotlib kaggle  
 
-### ⚡ Step 4: Allocate Resources for LLMs
-Since LLMs require significant resources, you need to request a **GPU** for faster inference. In the **terminal**, run:
-```bash
-salloc --partition=gpu --gres=gpu:1 --time=2:00:00
-```
-💡 This command allocates **1 GPU** for 2 hours. If you need more time or a different partition, adjust accordingly.
+# Temporarily add Kaggle to your system PATH
+export PATH=~/.local/bin:$PATH  
 
-✅ **Success!** You now have a GPU allocated for your HPC session.
+# Permanently add Kaggle to your system PATH
+echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc  
+
+# Apply the changes immediately
+source ~/.bashrc  
+
+# Create a new directory for your dataset and navigate into it
+mkdir -p ~/playstore_data && cd ~/playstore_data  
+
+# Download the Google Playstore dataset from Kaggle
+kaggle datasets download -d gauthamp10/google-playstore-apps  
+
+# Unzip the downloaded dataset
+unzip google-playstore-apps.zip  
+
+# List the extracted files to confirm successful download
+ls -lh  
+```
+✅ **Success!** Dataset downloaded and ready for analysis. 🎉
 
 ---
 
-## 🏗️ 3. Running a Pre-Trained LLM on HPC
-### 🤖 Step 5: Import Libraries in a Jupyter Notebook
-1️⃣ In **JupyterLab**, click on **Launcher (a + icon)** in the left sidebar.  
-2️⃣ Under **Notebook**, select **Python 3 (ipykernel)** to create a new notebook.  
-3️⃣ In the first cell, paste the following code and run it:
+## 🤖 3. Running a Pre-Trained LLM on HPC
+### 🏗️ Step 3: Load Dataset into Jupyter Notebook
+1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
+2️⃣ In the first code cell, run:
+```python
+import pandas as pd
+
+# Load dataset into a Pandas DataFrame
+playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
+
+# Display the first few rows to understand its structure
+print("Dataset Preview:")
+print(playstore_df.head())
+
+# Show column names for reference
+print("\nColumn Names:", playstore_df.columns.tolist())
+```
+✅ **Success!** Dataset is now loaded into your notebook and ready for analysis.
+
+---
+
+### ✍️ Step 4: Text Generation with GPT-2
+This step demonstrates how an LLM can generate text based on a given prompt.
+
+1️⃣ In a new code cell, import the necessary library:
 ```python
 from transformers import pipeline
 ```
-✅ **Success!** Hugging Face Transformers is now available. 🎉
-
-### 📝 Step 6: Load a Pre-Trained Model
-In the next **code cell**, paste and run:
+2️⃣ Load the GPT-2 model, which is a pre-trained language model:
 ```python
 generator = pipeline('text-generation', model='gpt2')
 ```
-
-✅ **Success!** Model is now ready for inference.
-
-### ✍️ Step 7: Generate Text Using GPT-2
-In another new **code cell**, paste and run:
+3️⃣ Generate text based on a given prompt:
 ```python
-output = generator("Once upon a time, in a futuristic city,", max_length=100)
+prompt = "Once upon a time, in a futuristic city,"
+output = generator(prompt, max_new_tokens=50)
+print("Generated Story:")
 print(output[0]['generated_text'])
 ```
 📌 **Expected Output:** A short AI-generated futuristic story! 📖
 
-💡 **Challenge:** Try modifying the prompt to see different outputs.
+💡 **Challenge:** Modify the `prompt` variable to explore different stories.
 
 ---
 
-## 🧠 4. Question Answering with LLMs on HPC
-### 📚 Step 8: Load a Pre-Trained QA Model
-In a new **code cell**, paste and run:
+### 🤔 Step 5: Analyze App Descriptions with GPT-2
+Instead of manually writing descriptions, let’s use GPT-2 to generate app descriptions automatically.
+
+1️⃣ Extract app names and format them into prompts:
 ```python
-qa_pipeline = pipeline('question-answering', model='deepset/roberta-base-squad2')
+# Ensure app names are valid strings and remove missing values
+app_descriptions = [f"{str(app)} is an app that " for app in playstore_df['App Name'].dropna()]
 ```
-✅ **Success!** We loaded a **RoBERTa-based QA model**.
-
-### 💡 Step 9: Ask a Question
-Now, test the model with a sample passage:
+2️⃣ Use GPT-2 to generate descriptions for each app:
 ```python
-context = "HPC enables researchers to solve complex problems by utilizing parallel computing and high-speed data processing."
-question = "What does HPC help researchers do?"
-
-result = qa_pipeline(question=question, context=context)
-print("Answer:", result['answer'])
+outputs = generator(app_descriptions[:10], max_new_tokens=50)  # Limiting to 10 for faster processing
 ```
-📌 **Expected Output:** "solve complex problems"
+3️⃣ Print generated app descriptions:
+```python
+print("Generated App Descriptions:")
+for app, output in zip(playstore_df['App Name'][:10], outputs):
+    print(f"{app}: {output[0]['generated_text']}")
+```
+📌 **Expected Output:** AI-generated app descriptions for multiple apps.
 
-💡 **Challenge:** Modify the context and question to explore more answers!
+💡 **Challenge:** Try processing more than 10 apps to analyze the variety of AI-generated text.
 
 ---
 
-## ⚡ 5. Running LLMs on HPC as Batch Jobs
-If you need to **process multiple text prompts or questions**, submit a **batch job** instead of running each task manually.
-
-### 🏗️ Step 10: Create a Batch Script
-Go back to the **HPC Terminal** and create a script:
-```bash
-touch llm_batch.sh
-nano llm_batch.sh
-```
-Paste this inside:
-```bash
-#!/bin/bash
-#SBATCH --job-name=llm_job
-#SBATCH --output=llm_output.txt
-#SBATCH --partition=gpu
-#SBATCH --gres=gpu:1
-#SBATCH --time=2:00:00
-
-module load python/3.8
-pip install --user transformers torch accelerate
-
-python -c "
-from transformers import pipeline;
-generator = pipeline('text-generation', model='gpt2');
-print(generator('AI is changing the world by', max_length=100))
-"
-```
-Save and exit (CTRL+X, then Y, then ENTER).
-
-### 🚀 Step 11: Submit the Job
-Run the script with:
-```bash
-sbatch llm_batch.sh
-```
-✅ **Success!** Your LLM job will now run in the background on HPC.
-
-To check the status:
-```bash
-squeue -u $USER
-```
-To see results:
-```bash
-cat llm_output.txt
-```
-
----
-
-## 🎯 6. Wrap-Up & Next Steps
+## 🎯 4. Wrap-Up & Next Steps
 🎉 Congratulations! You learned how to:
 - ✅ Access **HPC & JupyterLab** 🖥️
 - ✅ Install **LLM dependencies on HPC** 🔧
+- ✅ Download and analyze **Kaggle datasets** 📊
 - ✅ Use **GPT-2 for text generation** ✍️
-- ✅ Use **RoBERTa for question-answering** 💡
-- ✅ Run **batch jobs for efficient LLM execution** ⚡
+- ✅ Apply AI to real-world app descriptions 🏗️
 
-🚀 **Next Workshop:** Training Custom LLMs on HPC!
+🚀 **Next Workshop:** Fine-tuning Custom LLMs on HPC!
 
 ---
 
 ## 🔗 Additional Resources 📚
-- [CSUSB HPC Documentation](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
-- [Hugging Face Transformers](https://huggingface.co/docs) – Official guide for pre-trained AI models.
-- [Python for HPC](https://docs.python.org/3/library/multiprocessing.html) – Learn parallel processing in Python.
-- [HPC Batch Jobs](https://slurm.schedmd.com/documentation.html) – Guide to SLURM for job scheduling.
+- [[CSUSB HPC Documentation](https://hpc.csusb.edu/docs)](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
+- [[Hugging Face Transformers](https://huggingface.co/docs)](https://huggingface.co/docs) – Official guide for pre-trained AI models.
+- [[Kaggle Datasets](https://www.kaggle.com/datasets)](https://www.kaggle.com/datasets) – Find real-world datasets for AI projects.
+- [[Pandas Documentation](https://pandas.pydata.org/docs/)](https://pandas.pydata.org/docs/) – Learn how to handle structured data efficiently.
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
