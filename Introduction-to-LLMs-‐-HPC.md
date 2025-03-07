@@ -1,197 +1,186 @@
-# 🚀✨ Workshop: Introduction to Large Language Models (LLMs) on HPC ✨🚀  
+# 🚀✨ Workshop: Running Large Language Models (LLMs) on HPC ✨🚀
 
-## 🎯 Goal  
-🤖 Understand what a **Large Language Model (LLM)** is and how it can be used for text generation, question answering, and more, using **HPC and JupyterLab**. No prior experience needed—just bring your curiosity! 🚀  
+## 🎯 Goal
+🤖 Learn how to efficiently run Large Language Models (LLMs) on **High-Performance Computing (HPC) systems**, leveraging **JupyterLab** for scalable text generation and question-answering tasks. Whether you're new to LLMs or HPC, this hands-on workshop will guide you through the essentials! 🚀
 
 ---
 
-## 📌 What You Will Learn 🧠💡  
+## 📌 What You Will Learn 🧠💡
+✅ Why use **HPC** for running LLMs? 🚀  
 ✅ How to access and navigate **CSUSB HPC & JupyterLab** 🖥️  
-✅ What is a **Large Language Model (LLM)?** 📚  
-✅ How LLMs work and generate text ✍️  
-✅ How to use **pre-trained LLMs** for text generation and question answering 🤖  
-✅ Hands-on coding with **HPC for high-performance AI tasks** 🚀  
-✅ Basics of **Hugging Face Transformers** for working with LLMs  
+✅ Basics of **LLMs** and how they generate text ✍️  
+✅ How to run **pre-trained LLMs on HPC** for faster processing ⏩  
+✅ Using **Hugging Face Transformers** for text generation and QA  
+✅ Running **batch jobs** for LLM processing on **HPC clusters** ⚡  
 
 ---
 
-## 🔍 1. Accessing HPC & Setting Up Environment  
+## 🏆 Why Use HPC for Large Language Models?
+### 🚀 The Power of High-Performance Computing (HPC)
+LLMs are computationally expensive! Running them on personal devices can be **slow**, **memory-intensive**, and sometimes **impossible**. HPC systems solve this by:
+- **Parallelizing workloads** for faster execution ⚡
+- **Providing GPU acceleration** to handle large-scale deep learning models 🎮
+- **Handling large datasets** efficiently 📊
+- **Allowing batch processing** for automating multiple AI tasks 🏗️
 
-### 💻 Step 1: Access HPC Terminal via JupyterHub  
-1️⃣ **Go to HPC**.  
-2️⃣ **Click CI Logon** and log in using your school account.  
-3️⃣ After logging in, open **your HPC Terminal** within JupyterLab.  
-
-✅ You’re now ready to set up your LLM environment!  
+💡 *Think: What AI tasks can benefit from HPC? Jot down your ideas! 📝*
 
 ---
 
-## 🔧 2. Installing Dependencies & Setting Up Hugging Face  
+## 🔥 1. Getting Started: Accessing HPC via JupyterLab
+### 🖥️ Step 1: Log in to CSUSB HPC
+1️⃣ Open a web browser and go to [[CSUSB HPC Portal](https://hpc.csusb.edu/)](https://hpc.csusb.edu)  
+2️⃣ Click **CI Logon** and use your school credentials to sign in  
+3️⃣ Once logged in, find and **click on JupyterHub**
+4️⃣ **Launch JupyterLab** by selecting the latest available version
 
-### 💻 Step 2: Install Essential Libraries  
-Open the **HPC Terminal** and run the following commands to install necessary Python libraries:  
+✅ **Success!** You are now inside your HPC environment. 🎉
 
+### 💻 Step 2: Open a Terminal in JupyterLab
+To run commands, you need a **Terminal**:
+1️⃣ In **JupyterLab**, look at the left-hand sidebar. Click on the **Launcher (a + icon)** if it’s not already open.  
+2️⃣ Scroll down until you see the **Terminal** icon under “Other.” Click on it to open a new terminal window.  
+3️⃣ A new terminal will appear, ready for you to enter commands.  
+
+✅ **Success!** Your HPC terminal is open and ready for commands.
+
+---
+
+## 🔧 2. Setting Up Dependencies & Environment
+### 📁 Step 3: Install Required Libraries
+Now that you have your **HPC terminal** open, you need to install some essential libraries. Run the following command inside the **terminal**:
 ```bash
-pip install --user transformers torch pandas
+pip install --user transformers torch accelerate
 ```
-▶ **Run the command** and wait for the installation to complete.  
+✅ **Success!** Libraries installed for running LLMs. 🎉
 
-✅ Now you have installed **Hugging Face Transformers, Torch, and Pandas** for working with LLMs!  
-
----
-
-## 🤖 3. What is a Large Language Model (LLM)?  
-
-### 🧠 Understanding LLMs in Simple Terms  
-A **Large Language Model (LLM)** is an AI model that can understand and generate human-like text. It learns by analyzing huge amounts of text data, recognizing patterns, and predicting words based on context.  
-
-### 📌 Real-World Examples:  
-✅ **Chatbots** (Siri, Google Assistant, ChatGPT) 🗣️  
-✅ **AI-powered writing assistants** (Grammarly, Jasper AI) ✍️  
-✅ **Search engines** predicting your queries 🔍  
-✅ **AI-generated stories, essays, and summaries** 📖  
-
----
-
-## 🔥 4. How LLMs Work  
-
-### 🛠️ How Do LLMs Generate Text?  
-
-#### 📚 Training on Large Datasets  
-LLMs are trained on **billions of words** from books, articles, and websites.  
-
-#### 🔍 Predicting the Next Word  
-When given a sentence, the model **predicts the most likely next word**.  
-
-#### ✍️ Generating Coherent Responses  
-By repeating this process, it **forms complete sentences that make sense**.  
-
-📌 **Example: How AI predicts text**  
-Input: `"The sky is"`  
-Predicted Output: `"blue because of the way light scatters."`  
-
-💡 *Think: Where else do you see AI predicting text? Jot down your ideas! 📝*  
-
----
-
-## 🔧 5. Hands-on: Using a Pre-Trained LLM on HPC  
-
-### 💻 Step 3: Open a Jupyter Notebook  
-1️⃣ Navigate to **JupyterLab** on HPC.  
-2️⃣ Inside the **Jupyter Notebook interface**, create a **new Python 3 (ipykernel) notebook**.  
-
----
-
-### 📚 Step 4: Import Required Libraries  
-Copy and paste the following code into a new **code cell** in Jupyter Notebook:  
-
-```python
-from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
+### ⚡ Step 4: Allocate Resources for LLMs
+Since LLMs require significant resources, you need to request a **GPU** for faster inference. In the **terminal**, run:
+```bash
+salloc --partition=gpu --gres=gpu:1 --time=2:00:00
 ```
-▶ **Run the code** (Click the play button ▶).  
+💡 This command allocates **1 GPU** for 2 hours. If you need more time or a different partition, adjust accordingly.
+
+✅ **Success!** You now have a GPU allocated for your HPC session.
 
 ---
 
-### 🧠 Step 5: Load a Pre-Trained LLM  
-💡 We will use **GPT-2**, a popular model that generates human-like text.  
-
-Copy and paste the following code into a new **code cell**:  
-
+## 🏗️ 3. Running a Pre-Trained LLM on HPC
+### 🤖 Step 5: Import Libraries in a Jupyter Notebook
+1️⃣ In **JupyterLab**, click on **Launcher (a + icon)** in the left sidebar.  
+2️⃣ Under **Notebook**, select **Python 3 (ipykernel)** to create a new notebook.  
+3️⃣ In the first cell, paste the following code and run it:
 ```python
-# Load a pre-trained model for text generation
+from transformers import pipeline
+```
+✅ **Success!** Hugging Face Transformers is now available. 🎉
+
+### 📝 Step 6: Load a Pre-Trained Model
+In the next **code cell**, paste and run:
+```python
 generator = pipeline('text-generation', model='gpt2')
 ```
-▶ **Run the code**.  
 
----
+✅ **Success!** Model is now ready for inference.
 
-### 📝 Step 6: Generate Text Using the LLM  
-Copy and paste the following code into a new **code cell**:  
-
+### ✍️ Step 7: Generate Text Using GPT-2
+In another new **code cell**, paste and run:
 ```python
-# Use the model to generate text based on a given prompt
-output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
+output = generator("Once upon a time, in a futuristic city,", max_length=100)
 print(output[0]['generated_text'])
 ```
-▶ **Run the code**.  
+📌 **Expected Output:** A short AI-generated futuristic story! 📖
 
-📌 **Expected Output:** The model will continue the sentence, creating a short **AI-generated story**! 📖  
-
-🎯 **Exercise:** Try changing the prompt to something funny or mysterious! 🔥  
+💡 **Challenge:** Try modifying the prompt to see different outputs.
 
 ---
 
-## 🤖 6. Using LLMs for Question Answering on HPC  
-
-💡 LLMs can **answer questions based on a given context**!    
-
-Copy and paste the following code into a new **code cell**:  
-
+## 🧠 4. Question Answering with LLMs on HPC
+### 📚 Step 8: Load a Pre-Trained QA Model
+In a new **code cell**, paste and run:
 ```python
-# Load a pre-trained model for question answering
-qa_pipeline = pipeline('question-answering', model='distilbert-base-uncased-distilled-squad')
+qa_pipeline = pipeline('question-answering', model='deepset/roberta-base-squad2')
+```
+✅ **Success!** We loaded a **RoBERTa-based QA model**.
 
-# Example question and context
-context = "Hugging Face is a company that provides tools and models for natural language processing. Their library, Transformers, is widely used in AI."
-question = "What does Hugging Face do?"
+### 💡 Step 9: Ask a Question
+Now, test the model with a sample passage:
+```python
+context = "HPC enables researchers to solve complex problems by utilizing parallel computing and high-speed data processing."
+question = "What does HPC help researchers do?"
 
-# Use the model to answer the question based on the context
 result = qa_pipeline(question=question, context=context)
 print("Answer:", result['answer'])
 ```
-▶ **Run the code**.  
+📌 **Expected Output:** "solve complex problems"
 
-📌 **Expected Output:** `"Hugging Face provides tools and models for natural language processing."`  
-
-🎯 **Challenge:** Try asking the model a new question based on a different context!  
+💡 **Challenge:** Modify the context and question to explore more answers!
 
 ---
 
-## 💾 7. Saving and Transferring Data on HPC  
+## ⚡ 5. Running LLMs on HPC as Batch Jobs
+If you need to **process multiple text prompts or questions**, submit a **batch job** instead of running each task manually.
 
-### 📂 Step 7: Save the Generated Text  
-
-```python
-# Save generated text to a file
-with open("generated_text.txt", "w") as f:
-    f.write(output[0]['generated_text'])
-
-print("Generated text saved successfully!")
+### 🏗️ Step 10: Create a Batch Script
+Go back to the **HPC Terminal** and create a script:
+```bash
+touch llm_batch.sh
+nano llm_batch.sh
 ```
-▶ **Run the code** to save the generated text.  
+Paste this inside:
+```bash
+#!/bin/bash
+#SBATCH --job-name=llm_job
+#SBATCH --output=llm_output.txt
+#SBATCH --partition=gpu
+#SBATCH --gres=gpu:1
+#SBATCH --time=2:00:00
+
+module load python/3.8
+pip install --user transformers torch accelerate
+
+python -c "
+from transformers import pipeline;
+generator = pipeline('text-generation', model='gpt2');
+print(generator('AI is changing the world by', max_length=100))
+"
+```
+Save and exit (CTRL+X, then Y, then ENTER).
+
+### 🚀 Step 11: Submit the Job
+Run the script with:
+```bash
+sbatch llm_batch.sh
+```
+✅ **Success!** Your LLM job will now run in the background on HPC.
+
+To check the status:
+```bash
+squeue -u $USER
+```
+To see results:
+```bash
+cat llm_output.txt
+```
 
 ---
 
-### 📂 Step 8: Download the File to Your Local Machine  
+## 🎯 6. Wrap-Up & Next Steps
+🎉 Congratulations! You learned how to:
+- ✅ Access **HPC & JupyterLab** 🖥️
+- ✅ Install **LLM dependencies on HPC** 🔧
+- ✅ Use **GPT-2 for text generation** ✍️
+- ✅ Use **RoBERTa for question-answering** 💡
+- ✅ Run **batch jobs for efficient LLM execution** ⚡
 
-1️⃣ **Go to JupyterLab** in your browser.  
-2️⃣ **Find the file** `"generated_text.txt"` in the **working directory**.  
-3️⃣ **Right-click the file and select Download**.  
-
-✅ The generated text is now saved **locally on your computer**! 🎉  
-
----
-
-## 🎯 8. Wrap-Up & Next Steps  
-
-🎉 **Congratulations!** You learned how to:  
-
-✅ Access **CSUSB HPC & JupyterLab** 🖥️  
-✅ Use pre-trained **Large Language Models (LLMs)** 📚  
-✅ Generate AI-powered text using **GPT-2** ✍️  
-✅ Answer questions using **Hugging Face Transformers** 💬  
-✅ Save and transfer your AI-generated text 🚀  
-
-🚀 **Next Workshop:** Building an Advanced LLM Application on HPC! 🤖  
+🚀 **Next Workshop:** Training Custom LLMs on HPC!
 
 ---
 
-## 🔗 Additional AI & HPC Resources 📚  
+## 🔗 Additional Resources 📚
+- [CSUSB HPC Documentation](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
+- [Hugging Face Transformers](https://huggingface.co/docs) – Official guide for pre-trained AI models.
+- [Python for HPC](https://docs.python.org/3/library/multiprocessing.html) – Learn parallel processing in Python.
+- [HPC Batch Jobs](https://slurm.schedmd.com/documentation.html) – Guide to SLURM for job scheduling.
 
-- **[CSUSB HPC Guide](https://hpc.csusb.edu/)** – Learn more about HPC & JupyterLab.  
-- **[Hugging Face Transformers Documentation](https://huggingface.co/docs)** – Learn to use pre-trained LLMs.  
-- **[Google Colab Guide](https://colab.research.google.com/)** – Cloud-based Jupyter Notebook for AI experiments.  
-- **[Deep Learning with Python – Francois Chollet](https://www.amazon.com/dp/1617294438)** – A great book on deep learning fundamentals.  
-- **[Stanford CS224N: NLP with Deep Learning](http://web.stanford.edu/class/cs224n/)** – Stanford’s NLP course for understanding LLMs.  
-
-🎉 **Keep exploring AI on HPC, and see you at the next workshop! 🚀** 
+🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
