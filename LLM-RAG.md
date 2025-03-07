@@ -199,7 +199,7 @@ Now that you have learned how to retrieve and generate responses using RAG, try 
 ✅ Implement **Retrieval-Augmented Generation (RAG)** to improve text generation.  
 ✅ Use **Hugging Face** for easy access to pre-trained models and retrieval systems.  
 
-🚀 **Next Workshop:** Exploring Advanced RAG Techniques and Fine-Tuning Models! 🤖  
+🚀 **Next Workshop:** [🔍 Ethical AI & Future Trends](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-ethical-ai)  
 
 🔗 Additional AI Resources 📚
 
