@@ -219,12 +219,18 @@ plt.show()
 ✅ **Generate responses using an AI model**
 ✅ **Analyze and visualize retrieval success**
 
-🚀 **Next Workshop:** **Fine-Tuning RAG Models on HPC**  
+🚀 **Next Workshop:** [🔍 Ethical AI & Future Trends](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-ethical-ai)  
 
 🔗 **Additional Resources:**
-- [[Hugging Face RAG Documentation](https://huggingface.co/docs/transformers/model_doc/rag)](https://huggingface.co/docs/transformers/model_doc/rag)
-- [[CSUSB HPC Guide](https://csusb.edu/hpc)](https://csusb.edu/hpc)
-- [[FAISS Vector Search](https://faiss.ai/)](https://faiss.ai/)
-- [[Google Colab](https://colab.research.google.com/)](https://colab.research.google.com/)
+- [CSUSB HPC Guide](https://csusb.edu/hpc) – Official documentation on CSUSB HPC setup, job scheduling, and best practices.  
+- [Hugging Face RAG Documentation](https://huggingface.co/docs/transformers/model_doc/rag) – A detailed guide on Hugging Face’s RAG models, tokenizer, retriever, and generation methods.  
+- [Facebook AI’s FAISS Library](https://faiss.ai/) – Learn how FAISS enables large-scale similarity search in high-dimensional spaces.  
+- [Hugging Face Performance Optimization](https://huggingface.co/docs/transformers/performance) – Best practices for running Transformer-based models efficiently on high-performance computing clusters.  
+- [NVIDIA AI & HPC](https://developer.nvidia.com/hpc-ai) – NVIDIA’s guidelines on using GPUs for deep learning and AI workloads.  
+- [Dask for Large Datasets](https://docs.dask.org/en/latest/) – Dask is an excellent alternative to Pandas for working with massive datasets.  
+- [Apache Spark for AI](https://spark.apache.org/) – A powerful framework for distributed data processing and machine learning.  
+- [MLCommons Best Practices](https://mlcommons.org/en/) – Insights from MLCommons on benchmarking and optimizing large language models for high-performance computing.  
+- [Google AI Platform](https://cloud.google.com/ai-platform) – Guide on using cloud AI platforms for large-scale machine learning training.  
+- [Microsoft AI at Scale](https://www.microsoft.com/en-us/ai/ai-at-scale) – Learn how Microsoft integrates large-scale AI into real-world applications.  
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
