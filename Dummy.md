@@ -52,7 +52,8 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 
 ### Step 1: Open Terminal in JupyterLab
 1️⃣ Click **Terminal** in JupyterLab.    
-2️⃣ Run the following commands:
+2️⃣ Run the following commands:    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 
 ```bash
 # Install essential Python libraries for data analysis and visualization
@@ -91,7 +92,7 @@ ls -lh
 ### Step 3: Load the Dataset into a Pandas DataFrame    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)    
 
 ```python
 import pandas as pd  # Pandas helps us handle structured data
@@ -109,7 +110,7 @@ playstore_df.head()
 ### Step 4: Clean and Prepare Data for RAG    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)    
 
 ```python
 # Check for missing values
@@ -133,7 +134,7 @@ playstore_df.head()
 ### Step 5: Install and Import Required Libraries    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
 
 ```python
 from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
@@ -144,7 +145,7 @@ import faiss
 ### Step 6: Load a Pre-Trained RAG Model    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)    
 
 ```python
 # Load RAG model and retriever
@@ -157,7 +158,7 @@ model = pipeline("text-generation", model="gpt2")
 ### Step 7: Define Query and Retrieve Information    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
 
 ```python
 query = "What are the top categories in Google Playstore?"
@@ -169,7 +170,7 @@ retrieved_docs = None  # Retrieval disabled due to retriever removal
 ### Step 8: Generate a Response    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1f35-4c38-8004-b5dd-9f91a69c3fa2)    
 
 ```python
 # Generate response based on retrieved documents
@@ -188,7 +189,7 @@ print("Generated Answer:", generated_output)
 ### Step 9: Visualizing Retrieval Success Rate    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)    
+Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)    
 
 ```python
 import matplotlib.pyplot as plt
