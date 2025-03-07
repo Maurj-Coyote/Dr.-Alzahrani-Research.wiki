@@ -29,7 +29,7 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ## 🔥 1. Getting Started: Accessing HPC via JupyterLab
 ### 🖥️ Step 1: Log in to CSUSB HPC
-1️⃣ Open a web browser and go to [[CSUSB HPC Portal](https://hpc.csusb.edu/)](https://hpc.csusb.edu)  
+1️⃣ Open a web browser and go to [CSUSB HPC Portal](https://hpc.csusb.edu/)    
 2️⃣ Click **CI Logon** and use your school credentials to sign in  
 3️⃣ Once logged in, find and **click on JupyterHub**   
 4️⃣ **Launch JupyterLab** by selecting the latest available version
