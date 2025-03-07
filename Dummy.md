@@ -51,7 +51,7 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 ## 💻 **3. Install Dependencies, Setup Kaggle, and Download Dataset**
 
 ### Step 1: Open Terminal in JupyterLab
-1️⃣ Click **Terminal** in JupyterLab.
+1️⃣ Click **Terminal** in JupyterLab.    
 2️⃣ Run the following commands:
 
 ```bash
@@ -81,7 +81,6 @@ ls -lh
 ```
 
 ### Step 2: Run the Code
-▶ Click **Run** (▶) and check the output.
 
 ✅ **Now you have installed dependencies and downloaded the dataset! 🎉**
 
