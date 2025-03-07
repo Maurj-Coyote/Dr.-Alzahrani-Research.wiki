@@ -66,6 +66,8 @@ unzip google-playstore-apps.zip
 # List the extracted files to confirm successful download
 ls -lh  
 ```
+
+▶ Run the code    
 ✅ **Success!** Dataset downloaded and ready for analysis. 🎉
 
 ---
@@ -88,6 +90,7 @@ print(playstore_df.head())
 # Show column names for reference
 print("\nColumn Names:", playstore_df.columns.tolist())
 ```
+▶ Run the code    
 ✅ **Success!** Dataset is now loaded into your notebook and ready for analysis.
 
 ---
@@ -112,6 +115,7 @@ output = generator(prompt, max_new_tokens=50)
 print("Generated Story:")
 print(output[0]['generated_text'])
 ```
+▶ Run the code    
 📌 **Expected Output:** A short AI-generated futuristic story! 📖
 
 💡 **Challenge:** Modify the `prompt` variable to explore different stories.
@@ -138,6 +142,7 @@ print("Generated App Descriptions:")
 for app, output in zip(playstore_df['App Name'][:10], outputs):
     print(f"{app}: {output[0]['generated_text']}")
 ```
+▶ Run the code    
 📌 **Expected Output:** AI-generated app descriptions for multiple apps.
 
 💡 **Challenge:** Try processing more than 10 apps to analyze the variety of AI-generated text.
