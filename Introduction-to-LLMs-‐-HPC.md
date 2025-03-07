@@ -146,7 +146,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 - ✅ Use **GPT-2 for text generation** ✍️
 - ✅ Apply AI to real-world app descriptions 🏗️
 
-🚀 **Next Workshop:** Fine-tuning Custom LLMs on HPC!
+🚀 **Next Workshop:** [📚 LLM + RAG (AI-Powered Search)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-llm-rag)
 
 ---
 
