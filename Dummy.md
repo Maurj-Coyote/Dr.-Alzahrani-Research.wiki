@@ -39,40 +39,38 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ## 🔧 2. Setting Up Dependencies & Environment
 ### 📁 Step 2: Install Required Libraries
-Now that you have your **HPC terminal** open, you need to install some essential libraries. Run the following command inside the **terminal**:
+Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:
 ```bash
-pip install --user transformers torch accelerate pandas kaggle
-```
-✅ **Success!** Libraries installed for running LLMs and working with datasets. 🎉
+# Install essential Python libraries for data analysis and visualization
+pip install --user pandas seaborn matplotlib kaggle  
 
----
+# Temporarily add Kaggle to your system PATH
+export PATH=~/.local/bin:$PATH  
 
-## 📊 3. Loading a Kaggle Dataset
-### 💾 Step 3: Configure [Kaggle](https://www.kaggle.com/) API & Download Data
-1️⃣ In your **HPC Terminal**, create a **Kaggle API key** if you haven't already:
-   - Go to [Kaggle](https://www.kaggle.com/) and log in.
-   - Click on your profile picture > **Account**.
-   - Scroll down to **API** and click **Create New API Token**.
-   - A `kaggle.json` file will be downloaded.
+# Permanently add Kaggle to your system PATH
+echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc  
 
-2️⃣ Move `kaggle.json` to the correct location:
-```bash
-mkdir -p ~/.kaggle
-mv ~/Downloads/kaggle.json ~/.kaggle/
-chmod 600 ~/.kaggle/kaggle.json
-```
+# Apply the changes immediately
+source ~/.bashrc  
 
-3️⃣ Download a dataset (for example, the **Google Playstore Apps dataset**):
-```bash
-kaggle datasets download -d gauthamp10/google-playstore-apps -p ~/playstore_data
-unzip ~/playstore_data/google-playstore-apps.zip -d ~/playstore_data
+# Create a new directory for your dataset and navigate into it
+mkdir -p ~/playstore_data && cd ~/playstore_data  
+
+# Download the Google Playstore dataset from Kaggle
+kaggle datasets download -d gauthamp10/google-playstore-apps  
+
+# Unzip the downloaded dataset
+unzip google-playstore-apps.zip  
+
+# List the extracted files to confirm successful download
+ls -lh  
 ```
 ✅ **Success!** Dataset downloaded and ready for analysis. 🎉
 
 ---
 
-## 🤖 4. Running a Pre-Trained LLM on HPC
-### 🏗️ Step 4: Load Dataset into Jupyter Notebook
+## 🤖 3. Running a Pre-Trained LLM on HPC
+### 🏗️ Step 3: Load Dataset into Jupyter Notebook
 1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
 2️⃣ In the first code cell, run:
 ```python
@@ -88,7 +86,7 @@ playstore_df.head()
 
 ---
 
-### ✍️ Step 5: Text Generation with GPT-2
+### ✍️ Step 4: Text Generation with GPT-2
 Now, let’s generate some AI-based text:
 ```python
 from transformers import pipeline
@@ -103,7 +101,7 @@ print(output[0]['generated_text'])
 
 ---
 
-### 🤔 Step 6: Analyze App Descriptions with GPT-2
+### 🤔 Step 5: Analyze App Descriptions with GPT-2
 Let’s generate additional insights from the dataset:
 ```python
 sample_text = playstore_df['App'].sample(1).values[0] + " is an app that "
@@ -116,7 +114,7 @@ print(output[0]['generated_text'])
 
 ---
 
-## 🎯 5. Wrap-Up & Next Steps
+## 🎯 4. Wrap-Up & Next Steps
 🎉 Congratulations! You learned how to:
 - ✅ Access **HPC & JupyterLab** 🖥️
 - ✅ Install **LLM dependencies on HPC** 🔧
