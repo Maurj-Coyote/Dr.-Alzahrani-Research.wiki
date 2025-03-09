@@ -129,10 +129,13 @@ print("Answer:", result['answer'])
 
 🔗 Additional AI Resources 📚
 
-- [Hugging Face Transformers Documentation](https://huggingface.co/docs) – Learn how to use pre-trained LLMs with Hugging Face.    
-- [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.    
-- [OpenAI GPT Models](https://platform.openai.com/docs/) – Official documentation for GPT models, including usage examples.    
-- [Deep Learning with Python – Francois Chollet](https://www.amazon.com/Deep-Learning-Python-Francois-Chollet/dp/1617294438) – A great book on deep learning fundamentals.    
-- [Stanford CS224N: Natural Language Processing with Deep Learning](http://web.stanford.edu/class/cs224n/) – Stanford's NLP course for understanding LLMs in-depth.
+- [Hugging Face Transformers Documentation](https://huggingface.co/docs) – Learn how to use pre-trained LLMs with Hugging Face.
+- [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
+- [Hugging Face Course](https://huggingface.co/learn/nlp-course/en/chapter1/1) – A beginner-friendly introduction to NLP and LLMs.
+- [Microsoft Learn: Introduction to AI](https://learn.microsoft.com/en-us/training/paths/get-started-ai-fundamentals/) – A beginner-friendly introduction to AI concepts.
+- [Intro to LLMs (YouTube)](https://www.youtube.com/watch?v=DP0vZ0cE8bg) – A short beginner-friendly video explaining how LLMs work.
+- [OpenAI GPT Models](https://platform.openai.com/docs/) – Official documentation for GPT models, including usage examples.
+- [Deep Learning with Python – Francois Chollet](https://www.amazon.com/Deep-Learning-Python-Francois-Chollet/dp/1617294438) – A great book on deep learning fundamentals with hands-on coding exercises.
+- [Fast.ai’s Practical Deep Learning for Coders](https://course.fast.ai/) – A beginner-friendly course on deep learning.
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
