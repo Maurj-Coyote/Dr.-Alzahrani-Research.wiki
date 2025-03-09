@@ -207,7 +207,7 @@ Now that you have learned how to retrieve and generate responses using RAG, try 
 - [Google Colab Guide](https://colab.research.google.com/) – Free cloud-based Jupyter Notebooks for AI and machine learning experiments.
 - [Retrieval-Augmented Generation (RAG) Guide](https://www.youtube.com/watch?v=qN_2fnOPY-M) – A deep dive into RAG and its applications in NLP.
 - [FAISS: A Library for Efficient Similarity Search](https://faiss.ai/) – Learn how FAISS optimizes retrieval in large-scale vector databases.
-- [Stanford CS224N: NLP with Deep Learning](http://web.stanford.edu/class/cs224n/) – Stanford's NLP course covering transformer models and retrieval-based techniques.
+- [Microsoft Learn: Introduction to AI](https://learn.microsoft.com/en-us/training/paths/get-started-ai-fundamentals/) – A beginner-friendly guide to AI concepts, including machine learning and LLMs.
 - [Deep Learning Specialization – Andrew Ng](https://www.deeplearning.ai/) – A beginner-friendly introduction to deep learning concepts.
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
