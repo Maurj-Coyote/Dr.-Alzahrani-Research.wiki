@@ -166,5 +166,8 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 - [Hugging Face Transformers](https://huggingface.co/docs) – Official guide for pre-trained AI models.
 - [Kaggle Datasets](https://www.kaggle.com/datasets) – Find real-world datasets for AI projects.
 - [Pandas Documentation](https://pandas.pydata.org/docs/) – Learn how to handle structured data efficiently.
+- [Microsoft Learn: Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/intro-to-machine-learning/) – A beginner-friendly introduction to machine learning concepts.
+- [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
+- [Fast.ai’s Practical Deep Learning for Coders](https://course.fast.ai/) – A beginner-friendly course on deep learning.
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
