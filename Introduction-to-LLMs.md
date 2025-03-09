@@ -132,7 +132,7 @@ print("Answer:", result['answer'])
 - [Hugging Face Transformers Documentation](https://huggingface.co/docs) – Learn how to use pre-trained LLMs with Hugging Face.
 - [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
 - [Hugging Face Course](https://huggingface.co/learn/nlp-course/en/chapter1/1) – A beginner-friendly introduction to NLP and LLMs.
-- [Microsoft Learn: Introduction to AI](https://learn.microsoft.com/en-us/training/paths/get-started-ai-fundamentals/) – A beginner-friendly introduction to AI concepts.
+- [Microsoft Learn: Get Started with AI Fundamentals](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/) – A structured introduction to AI concepts, great for beginners.
 - [Intro to LLMs (YouTube)](https://www.youtube.com/watch?v=DP0vZ0cE8bg) – A short beginner-friendly video explaining how LLMs work.
 - [OpenAI GPT Models](https://platform.openai.com/docs/) – Official documentation for GPT models, including usage examples.
 - [Deep Learning with Python – Francois Chollet](https://www.amazon.com/Deep-Learning-Python-Francois-Chollet/dp/1617294438) – A great book on deep learning fundamentals with hands-on coding exercises.
