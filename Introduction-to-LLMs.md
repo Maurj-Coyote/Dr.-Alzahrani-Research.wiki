@@ -94,7 +94,7 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 🎯 Exercise: Try changing the prompt to something funny or mysterious! 🔥
 
 ---
-# 🤖 4. Using LLMs for Question Answering
+## 🤖 4. Using LLMs for Question Answering
 💡 LLMs can also answer questions based on a given context!    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
@@ -118,7 +118,7 @@ print("Answer:", result['answer'])
 
 ---
 
-# 🎯 5. Wrap-Up & Next Steps
+## 🎯 5. Wrap-Up & Next Steps
 🎉 Congratulations! Today you learned how to:
 
 - ✅ Use LLMs for text generation ✍️
