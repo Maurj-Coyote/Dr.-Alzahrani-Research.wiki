@@ -38,8 +38,9 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 - #### ✍️ Generating Coherent Responses  
   - By repeating this process, it forms complete sentences that make sense.
 
-📌 **Example: How AI predicts text**
-Input: "The sky is" Predicted Output: "blue because of the way light scatters."
+📌 **Example: How AI predicts text**   
+- Input: "The sky is"    
+- Predicted Output: "blue because of the way light scatters."
 
 💡 *Quick Thought: Where else do you see AI predicting text? Jot down your ideas! 📝*
 
