@@ -210,11 +210,8 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 
 ## 🔗 Additional Resources 📚
 - [CSUSB HPC Documentation](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
-- [Hugging Face Transformers](https://huggingface.co/docs) – Official guide for pre-trained AI models.
-- [Kaggle Datasets](https://www.kaggle.com/datasets) – Find real-world datasets for AI projects.
-- [Pandas Documentation](https://pandas.pydata.org/docs/) – Learn how to handle structured data efficiently.
-- [Microsoft Learn: Introduction to Machine Learning](https://learn.microsoft.com/en-us/training/modules/intro-to-machine-learning/) – A beginner-friendly introduction to machine learning concepts.
+- [Google Cloud Skills Boost: Machine Learning on Google Cloud](https://www.cloudskillsboost.google/course_templates/539) – Learn how to implement machine learning and AI models on Google Cloud's scalable infrastructure.
 - [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
-- [Fast.ai’s Practical Deep Learning for Coders](https://course.fast.ai/) – A beginner-friendly course on deep learning.
+- [Microsoft Learn: Get Started with AI Fundamentals](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/) – A structured introduction to AI concepts, great for beginners.
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
