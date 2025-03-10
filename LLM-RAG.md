@@ -71,8 +71,11 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 Explanation of Code: <a href="https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57" target="_blank">ChatGPT Link</a>
 
 ```python
-from huggingface_hub import notebook_login
-notebook_login()
+# Import Hugging Face login module
+from huggingface_hub import notebook_login  
+
+# Trigger login prompt
+notebook_login()  
 ```
 
 2️⃣ When prompted, paste the token you copied earlier.\
@@ -81,7 +84,8 @@ Run the following code to check if authentication is successful:
 Explanation of Code: <a href="https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd" target="_blank">ChatGPT Link</a>
 
 ```python
-!huggingface-cli whoami
+# Check if authentication is successful
+!huggingface-cli whoami  
 ```
 
 4️⃣ If it prints your Hugging Face username, the setup is complete!
@@ -97,7 +101,8 @@ Before importing the libraries, install the necessary dependencies by running th
 Explanation of Code: <a href="https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa" target="_blank">ChatGPT Link</a>
 
 ```python
-!pip install transformers faiss-cpu datasets  # Install Hugging Face, FAISS, and datasets
+# Install Hugging Face Transformers, FAISS, and datasets
+!pip install transformers faiss-cpu datasets  
 ```
 
 ▶ Click **Run** (▶) to install the required packages.
@@ -111,8 +116,9 @@ Then, import the necessary libraries:
 Explanation of Code: <a href="https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d" target="_blank">ChatGPT Link</a>
 
 ```python
-from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
-import faiss
+# Import required libraries
+from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration  
+import faiss  
 ```
 
 ▶ Click **Run** (▶) to import the libraries.
@@ -124,10 +130,17 @@ import faiss
 Explanation of Code: <a href="https://chatgpt.com/share/67cafc54-f3c0-8004-a121-af4a0faa0f5c" target="_blank">ChatGPT Link</a>
 
 ```python
-# Load RAG model and retriever
-tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
-retriever = None  # RAG retriever is removed to avoid large downloads
-model = pipeline("text-generation", model="gpt2")
+# Define tokenizer model name
+tokenizer_model = "facebook/rag-sequence-nq"  
+
+# Load the tokenizer
+tokenizer = RagTokenizer.from_pretrained(tokenizer_model)  
+
+# Define the text-generation model name
+generation_model = "gpt2"  
+
+# Load the text-generation model
+model = pipeline("text-generation", model=generation_model)  
 ```
 
 ▶ Click **Run** (▶) to load the pre-trained RAG model.
@@ -149,12 +162,14 @@ Type **'y'** and press **Enter** to allow the model to load properly. This is re
 Explanation of Code: <a href="https://chatgpt.com/share/67cafcc4-b258-8004-9f15-5b1e7d1d9419" target="_blank">ChatGPT Link</a>
 
 ```python
-# Define the query
-query = "What is the process of photosynthesis?"
+# Define user query
+query = "What is the process of photosynthesis?"  
 
-# Tokenize the query and retrieve relevant documents
-input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
-retrieved_docs = None  # Retrieval disabled due to retriever removal
+# Tokenize query
+input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")  
+
+# Retrieval is disabled as retriever is removed
+retrieved_docs = None  
 ```
 
 ▶ Click **Run** (▶) to retrieve documents related to the query.
@@ -166,10 +181,14 @@ retrieved_docs = None  # Retrieval disabled due to retriever removal
 Explanation of Code: <a href="https://chatgpt.com/share/67cafd2e-39b4-8004-9c52-ba1ac77e845f" target="_blank">ChatGPT Link</a>
 
 ```python
-# Generate the response based on the retrieved documents
-generated_output = model(query, max_length=100, truncation=True)[0]['generated_text']
-generated_text = generated_output
-print("Generated Answer:", generated_text)
+# Generate response based on retrieved documents
+output = model(query, max_length=100, truncation=True)  
+
+# Extract generated text
+generated_text = output[0]['generated_text']  
+
+# Print generated response
+print("Generated Answer:", generated_text)  
 ```
 
 ▶ Click **Run** (▶) to generate a response based on the retrieved documents.
