@@ -53,7 +53,7 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 ### Step 1: Open Terminal in JupyterLab
 1️⃣ Click **Terminal** in JupyterLab.    
 2️⃣ Run the following commands:    
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 
 ```bash
 # Install essential Python libraries for data analysis and retrieval
@@ -100,7 +100,7 @@ ls -lh
 ### Step 3: Load the Dataset into a Pandas DataFrame    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)    
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)    
 
 ```python
 # Import Pandas for data handling
@@ -122,7 +122,7 @@ print(playstore_df.head())
 ### Step 4: Clean and Prepare Data for RAG    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)    
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)    
 
 ```python
 # Check for missing values in the dataset
@@ -149,7 +149,7 @@ print(playstore_df.head())
 ### Step 5: Install and Import Required Libraries    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
 
 ```python
 # Import required Hugging Face and FAISS libraries
@@ -161,7 +161,7 @@ import faiss
 ### Step 6: Load a Pre-Trained RAG Model    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)    
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)    
 
 ```python
 # Define tokenizer model name
@@ -181,7 +181,7 @@ model = pipeline("text-generation", model=generation_model)
 ### Step 7: Define Query and Retrieve Information    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
 
 ```python
 # Define a user query
@@ -198,7 +198,7 @@ retrieved_docs = None
 ### Step 8: Generate a Response    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1f35-4c38-8004-b5dd-9f91a69c3fa2)    
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f35-4c38-8004-b5dd-9f91a69c3fa2)    
 
 ```python
 # Generate response based on retrieved documents
@@ -222,7 +222,7 @@ print("Generated Answer:", generated_response)
 ### Step 9: Visualizing Retrieval Success Rate    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)    
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)    
 
 ```python
 # Import visualization libraries
