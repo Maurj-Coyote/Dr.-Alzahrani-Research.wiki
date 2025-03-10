@@ -265,14 +265,8 @@ plt.show()
 
 🔗 **Additional Resources📚:**
 - [CSUSB HPC Guide](https://csusb.edu/hpc) – Official documentation on CSUSB HPC setup, job scheduling, and best practices.  
-- [Hugging Face RAG Documentation](https://huggingface.co/docs/transformers/model_doc/rag) – A detailed guide on Hugging Face’s RAG models, tokenizer, retriever, and generation methods.  
-- [Facebook AI’s FAISS Library](https://faiss.ai/) – Learn how FAISS enables large-scale similarity search in high-dimensional spaces.  
-- [Hugging Face Performance Optimization](https://huggingface.co/docs/transformers/performance) – Best practices for running Transformer-based models efficiently on high-performance computing clusters.  
-- [NVIDIA AI & HPC](https://developer.nvidia.com/hpc-ai) – NVIDIA’s guidelines on using GPUs for deep learning and AI workloads.  
-- [Dask for Large Datasets](https://docs.dask.org/en/latest/) – Dask is an excellent alternative to Pandas for working with massive datasets.  
-- [Apache Spark for AI](https://spark.apache.org/) – A powerful framework for distributed data processing and machine learning.  
-- [MLCommons Best Practices](https://mlcommons.org/en/) – Insights from MLCommons on benchmarking and optimizing large language models for high-performance computing.  
-- [Google AI Platform](https://cloud.google.com/ai-platform) – Guide on using cloud AI platforms for large-scale machine learning training.  
-- [Microsoft AI at Scale](https://www.microsoft.com/en-us/ai/ai-at-scale) – Learn how Microsoft integrates large-scale AI into real-world applications.  
+- [Google Colab Guide](https://colab.research.google.com/) – Free cloud-based Jupyter Notebooks for AI and machine learning experiments.
+- [Microsoft Learn: Use Your Own Data with Azure OpenAI](https://learn.microsoft.com/en-us/training/modules/use-own-data-azure-openai/) – Learn how to integrate and fine-tune OpenAI models with your own data using Azure.
+- [NVIDIA: Building RAG Agents with LLMs (DLI Course)](https://resources.nvidia.com/en-us-ai-large-language-models/building-rag-agents-with-llms-dli-course) – A hands-on Deep Learning Institute (DLI) course by NVIDIA on implementing Retrieval-Augmented Generation (RAG) with Large Language Models (LLMs). 
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
