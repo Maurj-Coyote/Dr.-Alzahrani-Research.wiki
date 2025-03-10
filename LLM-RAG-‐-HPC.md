@@ -56,8 +56,13 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 
 ```bash
-# Install essential Python libraries for data analysis and visualization
-pip install --user pandas seaborn matplotlib kaggle faiss-cpu transformers
+# Install essential Python libraries for data analysis and retrieval
+pip install --user pandas  
+pip install --user seaborn  
+pip install --user matplotlib  
+pip install --user kaggle  
+pip install --user faiss-cpu  
+pip install --user transformers  
 
 # Temporarily add Kaggle to your system PATH
 export PATH=~/.local/bin:$PATH  
@@ -68,8 +73,11 @@ echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc
 # Apply the changes immediately
 source ~/.bashrc  
 
-# Create a new directory for your dataset and navigate into it
-mkdir -p ~/playstore_data && cd ~/playstore_data  
+# Create a new directory for dataset storage
+mkdir -p ~/playstore_data  
+
+# Navigate to dataset directory
+cd ~/playstore_data  
 
 # Download the Google Playstore dataset from Kaggle
 kaggle datasets download -d gauthamp10/google-playstore-apps  
@@ -77,7 +85,7 @@ kaggle datasets download -d gauthamp10/google-playstore-apps
 # Unzip the downloaded dataset
 unzip google-playstore-apps.zip  
 
-# List the extracted files to confirm successful download
+# List extracted files to confirm successful download
 ls -lh  
 ```
 
@@ -95,13 +103,17 @@ ls -lh
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)    
 
 ```python
-import pandas as pd  # Pandas helps us handle structured data
+# Import Pandas for data handling
+import pandas as pd  
 
-# Load the Google Playstore dataset into a DataFrame
-playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
+# Define dataset path
+dataset_path = "~/playstore_data/Google-Playstore.csv"  
 
-# Display the first few rows of the dataset
-playstore_df.head()
+# Load dataset into Pandas DataFrame
+playstore_df = pd.read_csv(dataset_path)  
+
+# Display first few rows
+print(playstore_df.head())  
 ```
 ▶ Click **Run** (▶) and check the output.
 
@@ -113,15 +125,18 @@ playstore_df.head()
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)    
 
 ```python
-# Check for missing values
-print(playstore_df.isnull().sum())
+# Check for missing values in the dataset
+missing_values = playstore_df.isnull().sum()  
+print("Missing Values:\n", missing_values)  
 
-# Remove missing values and duplicates
-playstore_df.dropna(inplace=True)
-playstore_df.drop_duplicates(inplace=True)
+# Remove missing values
+playstore_df.dropna(inplace=True)  
 
-# Show cleaned dataset
-playstore_df.head()
+# Remove duplicate entries
+playstore_df.drop_duplicates(inplace=True)  
+
+# Display cleaned dataset
+print(playstore_df.head())  
 ```
 ▶ Click **Run** (▶) and check the output.
 
@@ -137,8 +152,9 @@ playstore_df.head()
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
 
 ```python
-from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration
-import faiss
+# Import required Hugging Face and FAISS libraries
+from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration  
+import faiss  
 ```
 ▶ Click **Run** (▶) to import the libraries.
 
@@ -148,10 +164,17 @@ import faiss
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)    
 
 ```python
-# Load RAG model and retriever
-tokenizer = RagTokenizer.from_pretrained("facebook/rag-sequence-nq")
-retriever = None  # RAG retriever removed to avoid large downloads
-model = pipeline("text-generation", model="gpt2")
+# Define tokenizer model name
+tokenizer_model = "facebook/rag-sequence-nq"  
+
+# Load tokenizer
+tokenizer = RagTokenizer.from_pretrained(tokenizer_model)  
+
+# Define generation model
+generation_model = "gpt2"  
+
+# Load text generation model
+model = pipeline("text-generation", model=generation_model)  
 ```
 ▶ Click **Run** (▶) to load the pre-trained model.
 
@@ -161,9 +184,14 @@ model = pipeline("text-generation", model="gpt2")
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
 
 ```python
-query = "What are the top categories in Google Playstore?"
-input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
-retrieved_docs = None  # Retrieval disabled due to retriever removal
+# Define a user query
+query = "What are the top categories in Google Playstore?"  
+
+# Tokenize query
+input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")  
+
+# Retrieval disabled since retriever is removed
+retrieved_docs = None  
 ```
 ▶ Click **Run** (▶) to retrieve information.
 
@@ -174,8 +202,13 @@ Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1f35-4c38-8004
 
 ```python
 # Generate response based on retrieved documents
-generated_output = model(query, max_length=100, truncation=True)[0]['generated_text']
-print("Generated Answer:", generated_output)
+output = model(query, max_length=100, truncation=True)  
+
+# Extract generated response
+generated_response = output[0]['generated_text']  
+
+# Print generated answer
+print("Generated Answer:", generated_response)  
 ```
 ▶ Click **Run** (▶) to generate a response.
 
@@ -192,15 +225,24 @@ print("Generated Answer:", generated_output)
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)    
 
 ```python
-import matplotlib.pyplot as plt
-import seaborn as sns
+# Import visualization libraries
+import matplotlib.pyplot as plt  
+import seaborn as sns  
 
-# Create a bar chart for category distribution
-plt.figure(figsize=(12, 5))
-sns.countplot(x=playstore_df["Category"])
-plt.xticks(rotation=90)
-plt.title("Distribution of App Categories in Google Playstore")
-plt.show()
+# Set figure size for better visualization
+plt.figure(figsize=(12, 5))  
+
+# Create bar plot for app categories
+sns.countplot(x=playstore_df["Category"])  
+
+# Rotate x-axis labels for readability
+plt.xticks(rotation=90)  
+
+# Set title
+plt.title("Distribution of App Categories in Google Playstore")  
+
+# Display the plot
+plt.show()  
 ```
 ▶ Click **Run** (▶) and check the output.
 
