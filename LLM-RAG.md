@@ -63,7 +63,6 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 ### 📚 **Step 3: Login in Colab with the Token**
 
 1️⃣ Open a new cell in Google Colab and run the following code:
-2. Hello
 
 <a href="https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57" target="_blank">ChatGPT explanation for the code</a>
 
