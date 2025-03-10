@@ -15,7 +15,7 @@
 
 ---
 
-## 🏆 Why Use HPC for Large Language Models?
+## 🏆 Why use **HPC** for running LLMs? 🚀
 ### 🚀 The Power of High-Performance Computing (HPC)
 LLMs are computationally expensive! Running them on personal devices can be **slow**, **memory-intensive**, and sometimes **impossible**. HPC systems solve this by:
 - **Parallelizing workloads** for faster execution ⚡
@@ -26,7 +26,7 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ---
 
-## 🔥 1. Getting Started: Accessing HPC via JupyterLab
+## 🔥 1. How to access and navigate **CSUSB HPC & JupyterLab** 🖥️ 
 ### 🖥️ Step 1: Log in to CSUSB HPC
 1️⃣ Open a web browser and go to [CSUSB HPC Portal](https://hpc.csusb.edu/)  
 2️⃣ Click **CI Logon** and use your school credentials to sign in  
@@ -37,7 +37,7 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ---
 
-## 🔧 2. Setting Up Dependencies & Environment
+## 🔧 2. Basics of **LLMs** and how they generate text ✍️  
 ### 📁 Step 2: Install Required Libraries
 Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:    
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
@@ -81,7 +81,7 @@ ls -lh
 
 ---
 
-## 🤖 3. Running a Pre-Trained LLM on HPC
+## 🤖 3. How to run **pre-trained LLMs on HPC** for faster processing ⏩ 
 ### 🏗️ Step 3: Load Dataset into Jupyter Notebook
 1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
 2️⃣ In the first code cell, run:    
@@ -111,7 +111,7 @@ print("\nColumn Names:", column_names)
 
 ---
 
-### ✍️ Step 4: Text Generation with GPT-2
+### ✍️ Step 4: Using **Hugging Face Transformers** for text generation and QA  
 This step demonstrates how an LLM can generate text based on a given prompt.
 
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb17fa-9d94-8004-82cf-28100b37fbdb)
