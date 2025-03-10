@@ -264,7 +264,7 @@ plt.show()
 🚀 **Next Workshop:** [🔍 Ethical AI & Future Trends](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-ethical-ai)  
 
 🔗 **Additional Resources📚:**
-- [CSUSB HPC Guide](https://csusb.edu/hpc) – Official documentation on CSUSB HPC setup, job scheduling, and best practices.  
+- [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing) – Explore CSUSB's HPC resources, training, and support for research and computational tasks.  
 - [Google Colab Guide](https://colab.research.google.com/) – Free cloud-based Jupyter Notebooks for AI and machine learning experiments.
 - [Microsoft Learn: Use Your Own Data with Azure OpenAI](https://learn.microsoft.com/en-us/training/modules/use-own-data-azure-openai/) – Learn how to integrate and fine-tune OpenAI models with your own data using Azure.
 - [NVIDIA: Building RAG Agents with LLMs (DLI Course)](https://resources.nvidia.com/en-us-ai-large-language-models/building-rag-agents-with-llms-dli-course) – A hands-on Deep Learning Institute (DLI) course by NVIDIA on implementing Retrieval-Augmented Generation (RAG) with Large Language Models (LLMs). 
