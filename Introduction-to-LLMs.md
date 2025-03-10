@@ -58,7 +58,8 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
-from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
+# Import pipeline from Hugging Face for easy LLM use
+from transformers import pipeline  
 ```
 3️⃣ Run the code ▶ (click the play button ▶)
 
