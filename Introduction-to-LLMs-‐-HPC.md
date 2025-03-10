@@ -42,20 +42,29 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:    
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 ```bash
-# Install essential Python libraries for data analysis and visualization
-pip install --user pandas seaborn matplotlib kaggle  
+# Install essential Python libraries
+pip install --user pandas  
 
-# Temporarily add Kaggle to your system PATH
+pip install --user seaborn  
+
+pip install --user matplotlib  
+
+pip install --user kaggle  
+
+# Temporarily add Kaggle to system PATH
 export PATH=~/.local/bin:$PATH  
 
-# Permanently add Kaggle to your system PATH
+# Permanently add Kaggle to system PATH
 echo 'export PATH=~/.local/bin:$PATH' >> ~/.bashrc  
 
-# Apply the changes immediately
+# Apply changes immediately
 source ~/.bashrc  
 
-# Create a new directory for your dataset and navigate into it
-mkdir -p ~/playstore_data && cd ~/playstore_data  
+# Create a new directory for dataset storage
+mkdir -p ~/playstore_data  
+
+# Navigate into the dataset directory
+cd ~/playstore_data  
 
 # Download the Google Playstore dataset from Kaggle
 kaggle datasets download -d gauthamp10/google-playstore-apps  
@@ -63,7 +72,7 @@ kaggle datasets download -d gauthamp10/google-playstore-apps
 # Unzip the downloaded dataset
 unzip google-playstore-apps.zip  
 
-# List the extracted files to confirm successful download
+# List extracted files to confirm successful download
 ls -lh  
 ```
 
@@ -78,17 +87,24 @@ ls -lh
 2️⃣ In the first code cell, run:    
 Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1794-47c4-8004-86e4-4231aa963ed4)
 ```python
-import pandas as pd
+# Import Pandas library
+import pandas as pd  
+
+# Define dataset file path
+dataset_path = "~/playstore_data/Google-Playstore.csv"  
 
 # Load dataset into a Pandas DataFrame
-playstore_df = pd.read_csv("~/playstore_data/Google-Playstore.csv")
+playstore_df = pd.read_csv(dataset_path)  
 
-# Display the first few rows to understand its structure
-print("Dataset Preview:")
-print(playstore_df.head())
+# Display the first few rows of the dataset
+print("Dataset Preview:")  
+print(playstore_df.head())  
 
-# Show column names for reference
-print("\nColumn Names:", playstore_df.columns.tolist())
+# Extract column names for reference
+column_names = playstore_df.columns.tolist()  
+
+# Print column names
+print("\nColumn Names:", column_names)  
 ```
 ▶ Run the code    
 ✅ **Success!** Dataset is now loaded into your notebook and ready for analysis.
@@ -102,18 +118,37 @@ Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb17fa-9d94-8004
 
 1️⃣ In a new code cell, import the necessary library:
 ```python
-from transformers import pipeline
+# Import Hugging Face pipeline
+from transformers import pipeline  
 ```
 2️⃣ Load the GPT-2 model, which is a pre-trained language model:
 ```python
-generator = pipeline('text-generation', model='gpt2')
+# Define text generation task
+task = "text-generation"  
+
+# Specify model name
+model_name = "gpt2"  
+
+# Load the pre-trained GPT-2 model
+generator = pipeline(task, model=model_name)  
 ```
 3️⃣ Generate text based on a given prompt:
 ```python
-prompt = "Once upon a time, in a futuristic city,"
-output = generator(prompt, max_new_tokens=50)
-print("Generated Story:")
-print(output[0]['generated_text'])
+# Define input prompt
+prompt = "Once upon a time, in a futuristic city,"  
+
+# Set maximum number of new tokens
+max_tokens = 50  
+
+# Generate text based on prompt
+output = generator(prompt, max_new_tokens=max_tokens)  
+
+# Extract generated text
+generated_story = output[0]['generated_text']  
+
+# Print generated story
+print("Generated Story:")  
+print(generated_story)  
 ```
 ▶ Run the code    
 📌 **Expected Output:** A short AI-generated futuristic story! 📖
@@ -129,18 +164,30 @@ Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1863-4454-8004
 
 1️⃣ Extract app names and format them into prompts:
 ```python
-# Ensure app names are valid strings and remove missing values
-app_descriptions = [f"{str(app)} is an app that " for app in playstore_df['App Name'].dropna()]
+# Extract app names from dataset
+app_names = playstore_df['App Name'].dropna()  
+
+# Convert app names into prompts for description generation
+app_descriptions = [f"{str(app)} is an app that " for app in app_names]  
 ```
 2️⃣ Use GPT-2 to generate descriptions for each app:
 ```python
-outputs = generator(app_descriptions[:10], max_new_tokens=50)  # Limiting to 10 for faster processing
+# Select first 10 app names to generate descriptions
+selected_apps = app_descriptions[:10]  
+
+# Set max tokens for generated descriptions
+max_description_tokens = 50  
+
+# Generate text for app descriptions
+outputs = generator(selected_apps, max_new_tokens=max_description_tokens)  
 ```
 3️⃣ Print generated app descriptions:
 ```python
-print("Generated App Descriptions:")
-for app, output in zip(playstore_df['App Name'][:10], outputs):
-    print(f"{app}: {output[0]['generated_text']}")
+# Print generated descriptions for each app
+print("Generated App Descriptions:")  
+for app, output in zip(playstore_df['App Name'][:10], outputs):  
+    generated_text = output[0]['generated_text']  
+    print(f"{app}: {generated_text}")  
 ```
 ▶ Run the code    
 📌 **Expected Output:** AI-generated app descriptions for multiple apps.
