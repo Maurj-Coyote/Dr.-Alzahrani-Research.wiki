@@ -59,7 +59,7 @@ Input: "The sky is" Predicted Output: "blue because of the way light scatters."
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
 ```
-▶ Run the code(Click the play button ▶)
+3️⃣ Run the code ▶(Click the play button ▶)
 
 ### 🧠 Step 3: Load a Pre-Trained LLM
 💡 We will use GPT-2, a popular model that generates human-like text.    
