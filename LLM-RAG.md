@@ -226,7 +226,7 @@ Now that you have learned how to retrieve and generate responses using RAG, try 
 - [Google Colab Guide](https://colab.research.google.com/) – Free cloud-based Jupyter Notebooks for AI and machine learning experiments.
 - [Retrieval-Augmented Generation (RAG) Guide](https://www.youtube.com/watch?v=qN_2fnOPY-M) – A deep dive into RAG and its applications in NLP.
 - [FAISS: A Library for Efficient Similarity Search](https://faiss.ai/) – Learn how FAISS optimizes retrieval in large-scale vector databases.
-- [Microsoft Learn: Introduction to AI](https://learn.microsoft.com/en-us/training/paths/get-started-ai-fundamentals/) – A beginner-friendly guide to AI concepts, including machine learning and LLMs.
+- [Microsoft Learn: Retrieval-Augmented Generation (RAG) with Azure Databricks](https://learn.microsoft.com/en-us/training/modules/retrieval-augmented-generation-azure-databricks/) – Learn how to implement RAG using Azure Databricks for scalable AI solutions.
 - [Deep Learning Specialization – Andrew Ng](https://www.deeplearning.ai/) – A beginner-friendly introduction to deep learning concepts.
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
