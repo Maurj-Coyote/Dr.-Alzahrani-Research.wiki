@@ -59,7 +59,7 @@ Input: "The sky is" Predicted Output: "blue because of the way light scatters."
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
 ```
-3️⃣ Run the code ▶(Click the play button ▶)
+3️⃣ Run the code ▶ (click the play button ▶)
 
 ### 🧠 Step 3: Load a Pre-Trained LLM
 💡 We will use GPT-2, a popular model that generates human-like text.    
@@ -77,7 +77,7 @@ model_name = 'gpt2'
 # Load the pre-trained model for text generation
 generator = pipeline(task, model=model_name)
 ```
-▶ Run the code
+3️⃣ Run the code ▶
 
 ### 📝 Step 4: Generate Text Using the LLM    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
@@ -97,7 +97,7 @@ output = generator(prompt_text, max_length=max_length)
 generated_text = output[0]['generated_text']
 print(generated_text)
 ```
-▶ Run the code
+3️⃣ Run the code ▶
 
 📌 Expected Output:
 The model will continue the sentence, creating a short AI-generated story! 📖
@@ -137,7 +137,7 @@ result = qa_pipeline(question=question_text, context=context_text)
 answer_text = result['answer']
 print("Answer:", answer_text)
 ```
-▶ Run the code
+3️⃣ Run the code ▶
 
 📌 Expected Output: provides tools and models for natural language processing.
 
