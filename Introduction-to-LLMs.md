@@ -33,7 +33,7 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 - - LLMs are trained on **billions of words** from books, articles, and websites.
 
 - #### 🔍 Predicting the Next Word  
-- - When given a sentence, the model predicts the most likely next word.
+  - When given a sentence, the model predicts the most likely next word.
 
 - #### ✍️ Generating Coherent Responses  
 - - By repeating this process, it forms complete sentences that make sense.
