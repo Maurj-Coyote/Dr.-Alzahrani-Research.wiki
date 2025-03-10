@@ -139,7 +139,7 @@ print("Answer:", answer_text)
 ```
 ▶ Run the code
 
-📌 Expected Output: Hugging Face provides tools and models for natural language processing.
+📌 Expected Output: provides tools and models for natural language processing.
 
 ---
 
