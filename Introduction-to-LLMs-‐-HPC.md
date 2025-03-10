@@ -40,7 +40,7 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 ## 🔧 2. Setting Up Dependencies & Environment
 ### 📁 Step 2: Install Required Libraries
 Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:    
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 ```bash
 # Install essential Python libraries
 pip install --user pandas  
@@ -85,7 +85,7 @@ ls -lh
 ### 🏗️ Step 3: Load Dataset into Jupyter Notebook
 1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
 2️⃣ In the first code cell, run:    
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1794-47c4-8004-86e4-4231aa963ed4)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1794-47c4-8004-86e4-4231aa963ed4)
 ```python
 # Import Pandas library
 import pandas as pd  
@@ -114,7 +114,7 @@ print("\nColumn Names:", column_names)
 ### ✍️ Step 4: Text Generation with GPT-2
 This step demonstrates how an LLM can generate text based on a given prompt.
 
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb17fa-9d94-8004-82cf-28100b37fbdb)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb17fa-9d94-8004-82cf-28100b37fbdb)
 
 1️⃣ In a new code cell, import the necessary library:
 ```python
@@ -160,7 +160,7 @@ print(generated_story)
 ### 🤔 Step 5: Analyze App Descriptions with GPT-2
 Instead of manually writing descriptions, let’s use GPT-2 to generate app descriptions automatically.
 
-Explanation of Code: [ChatGPT Link](https://chatgpt.com/share/67cb1863-4454-8004-844c-41cb9b1f197e)
+[ChatGPT explanation for the code](https://chatgpt.com/share/67cb1863-4454-8004-844c-41cb9b1f197e)
 
 1️⃣ Extract app names and format them into prompts:
 ```python
