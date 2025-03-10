@@ -68,7 +68,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 
 1️⃣ Open a new cell in Google Colab and run the following code:
 
-Explanation of Code: <a href="https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67cafa63-35d0-8004-bfdc-f36ffb25ae57" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Import Hugging Face login module
@@ -81,7 +81,7 @@ notebook_login()
 2️⃣ When prompted, paste the token you copied earlier.\
 3️⃣ **Verify Authentication**:\
 Run the following code to check if authentication is successful:
-Explanation of Code: <a href="https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Check if authentication is successful
@@ -98,7 +98,7 @@ Before importing the libraries, install the necessary dependencies by running th
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67cafb46-9940-8004-8618-4f0cb0dfd5aa" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Install Hugging Face Transformers, FAISS, and datasets
@@ -113,7 +113,7 @@ Then, import the necessary libraries:
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67cafbb3-4074-8004-8fd6-58b28b1cdd4d" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Import required libraries
@@ -127,7 +127,7 @@ import faiss
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67cafc54-f3c0-8004-a121-af4a0faa0f5c" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67cafc54-f3c0-8004-a121-af4a0faa0f5c" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Define tokenizer model name
@@ -159,7 +159,7 @@ Type **'y'** and press **Enter** to allow the model to load properly. This is re
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67cafcc4-b258-8004-9f15-5b1e7d1d9419" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67cafcc4-b258-8004-9f15-5b1e7d1d9419" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Define user query
@@ -178,7 +178,7 @@ retrieved_docs = None
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67cafd2e-39b4-8004-9c52-ba1ac77e845f" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67cafd2e-39b4-8004-9c52-ba1ac77e845f" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Generate response based on retrieved documents
