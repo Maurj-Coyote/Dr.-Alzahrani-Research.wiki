@@ -160,7 +160,7 @@ print("Answer:", answer_text)
 
 - [Google Cloud Skills Boost: Machine Learning on Google Cloud](https://www.cloudskillsboost.google/course_templates/539) – Learn how to implement machine learning and AI models on Google Cloud's scalable infrastructure.
 - [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
-- [Microsoft Learn: Get Started with AI Fundamentals](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/) – A structured introduction to AI concepts, great for beginners.
+- [Microsoft Learn: Get Started with Prompt Flow](https://learn.microsoft.com/en-us/training/modules/get-started-prompt-flow/) – Explore how to design and optimize prompts for AI models using Microsoft's Prompt Flow.
 - [Coursera: Generative AI Engineering with LLMs](https://www.coursera.org/specializations/generative-ai-engineering-with-llms?utm_medium=institutions&utm_source=ibm-skills-network&utm_campaign=TrainingBlog-GenAIEngineeringwithLLMs) – A specialization covering foundational and advanced techniques in LLM engineering, provided by IBM.
 
 
