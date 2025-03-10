@@ -80,7 +80,7 @@ notebook_login()
 
 2️⃣ When prompted, paste the token you copied earlier.\
 3️⃣ **Verify Authentication**:\
-Run the following code to check if authentication is successful:
+Run the following code to check if authentication is successful:   
 <a href="https://chatgpt.com/share/67caface-5ed8-8004-a60c-5132ec7113bd" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
