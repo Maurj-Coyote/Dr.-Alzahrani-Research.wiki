@@ -212,6 +212,6 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 - [CSUSB HPC Documentation](https://hpc.csusb.edu/docs) – How to use HPC for AI tasks.
 - [Google Cloud Skills Boost: Machine Learning on Google Cloud](https://www.cloudskillsboost.google/course_templates/539) – Learn how to implement machine learning and AI models on Google Cloud's scalable infrastructure.
 - [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
-- [Microsoft Learn: Get Started with AI Fundamentals](https://learn.microsoft.com/en-us/training/modules/get-started-ai-fundamentals/) – A structured introduction to AI concepts, great for beginners.
+- [Microsoft Learn: Get Started with Prompt Flow](https://learn.microsoft.com/en-us/training/modules/get-started-prompt-flow/) – Explore how to design and optimize prompts for AI models using Microsoft's Prompt Flow.
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
