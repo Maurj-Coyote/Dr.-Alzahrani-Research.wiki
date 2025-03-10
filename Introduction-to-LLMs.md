@@ -155,10 +155,10 @@ print("Answer:", answer_text)
 
 🔗 Additional AI Resources 📚
 
-- [Google Cloud Skills Boost: Machine Learning on Google Cloud](https://www.cloudskillsboost.google/course_templates/539) – Learn how to implement machine learning and AI models on Google Cloud's scalable infrastructure.
-- [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
-- [Microsoft Learn: Get Started with Prompt Flow](https://learn.microsoft.com/en-us/training/modules/get-started-prompt-flow/) – Explore how to design and optimize prompts for AI models using Microsoft's Prompt Flow.
+- [Google Colab Guide](https://colab.research.google.com/)
+- [Google Colab Gude LLM] - Does not exist
 - [Microsoft Learn: Introduction to large language models](https://learn.microsoft.com/en-us/training/modules/introduction-large-language-models/)
+- [What is LLM (Large Language Model)?](https://aws.amazon.com/what-is/large-language-model/)
 
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
