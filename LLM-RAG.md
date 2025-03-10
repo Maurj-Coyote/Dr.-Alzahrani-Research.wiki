@@ -222,11 +222,10 @@ Now that you have learned how to retrieve and generate responses using RAG, try 
 
 🔗 Additional AI Resources 📚
 
-- [Hugging Face Transformers Documentation](https://huggingface.co/docs) – Official documentation for working with pre-trained LLMs and RAG models.
 - [Google Colab Guide](https://colab.research.google.com/) – Free cloud-based Jupyter Notebooks for AI and machine learning experiments.
-- [Retrieval-Augmented Generation (RAG) Guide](https://www.youtube.com/watch?v=qN_2fnOPY-M) – A deep dive into RAG and its applications in NLP.
-- [FAISS: A Library for Efficient Similarity Search](https://faiss.ai/) – Learn how FAISS optimizes retrieval in large-scale vector databases.
-- [Microsoft Learn: Retrieval-Augmented Generation (RAG) with Azure Databricks](https://learn.microsoft.com/en-us/training/modules/retrieval-augmented-generation-azure-databricks/) – Learn how to implement RAG using Azure Databricks for scalable AI solutions.
-- [Deep Learning Specialization – Andrew Ng](https://www.deeplearning.ai/) – A beginner-friendly introduction to deep learning concepts.
+- [Microsoft Learn: Use Your Own Data with Azure OpenAI](https://learn.microsoft.com/en-us/training/modules/use-own-data-azure-openai/) – Learn how to integrate and fine-tune OpenAI models with your own data using Azure.
+- [AWS: What is Retrieval-Augmented Generation (RAG)?](https://aws.amazon.com/what-is/retrieval-augmented-generation/) – Learn about the fundamentals of RAG and how AWS services can be used to implement it.
+- - [NVIDIA: Building RAG Agents with LLMs (DLI Course)](https://resources.nvidia.com/en-us-ai-large-language-models/building-rag-agents-with-llms-dli-course) – A hands-on Deep Learning Institute (DLI) course by NVIDIA on implementing Retrieval-Augmented Generation (RAG) with Large Language Models (LLMs).
+
 
 🎉 Keep learning AI, and see you at the next workshop! 🚀
