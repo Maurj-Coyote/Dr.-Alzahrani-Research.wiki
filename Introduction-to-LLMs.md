@@ -58,7 +58,7 @@ Input: "The sky is" Predicted Output: "blue because of the way light scatters."
 ### 📚 Step 2: Import Required Libraries
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67caf38c-8f0c-8004-9dff-1b2441a14b83" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 from transformers import pipeline  # Import pipeline from Hugging Face for easy LLM use
@@ -69,7 +69,7 @@ from transformers import pipeline  # Import pipeline from Hugging Face for easy 
 💡 We will use GPT-2, a popular model that generates human-like text.    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67caf3f2-c6ac-8004-a5d5-a34e8a75b783" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67caf3f2-c6ac-8004-a5d5-a34e8a75b783" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Define the task as text generation
@@ -86,7 +86,7 @@ generator = pipeline(task, model=model_name)
 ### 📝 Step 4: Generate Text Using the LLM    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67caf460-e874-8004-a418-040789cda3cf" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67caf460-e874-8004-a418-040789cda3cf" target="_blank">ChatGPT explanation for the code</a>
 ```python
 # Define the input text prompt
 prompt_text = "Once upon a time, in a faraway land, there was a magical forest."
@@ -113,7 +113,7 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 💡 LLMs can also answer questions based on a given context!    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
-Explanation of Code: <a href="https://chatgpt.com/share/67caf4c1-cfe4-8004-b55c-20ed9f92f25c" target="_blank">ChatGPT Link</a>
+<a href="https://chatgpt.com/share/67caf4c1-cfe4-8004-b55c-20ed9f92f25c" target="_blank">ChatGPT explanation for the code</a>
 
 ```python
 # Define the task as question answering
