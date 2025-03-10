@@ -27,7 +27,7 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 
 ---
 
-## 🔥 2. How LLMs Work
+## 🔥 2. How do LLMs work?
 ### 🛠️ How Do LLMs Generate Text?
 #### 📚 Training on Large Datasets  
 LLMs are trained on **billions of words** from books, articles, and websites.
@@ -45,7 +45,7 @@ Input: "The sky is" Predicted Output: "blue because of the way light scatters."
 
 ---
 
-## 🔧 3. Hands-on: Using a Pre-Trained LLM
+## 🔧 3. How to use pre-trained LLMs for text generation
 
 ### 💻 Step 1: Open Google Colab
 1️⃣ Open [Google Colab](https://colab.research.google.com/)  
@@ -105,7 +105,7 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 🎯 Exercise: Try changing the prompt to something funny or mysterious! 🔥
 
 ---
-## 🤖 4. Using LLMs for Question Answering
+## 🤖 4. How to use LLMs for answering questions
 💡 LLMs can also answer questions based on a given context!    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
