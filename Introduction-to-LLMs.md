@@ -72,8 +72,14 @@ from transformers import pipeline  # Import pipeline from Hugging Face for easy 
 Explanation of Code: <a href="https://chatgpt.com/share/67caf3f2-c6ac-8004-a5d5-a34e8a75b783" target="_blank">ChatGPT Link</a>
 
 ```python
-# Load a pre-trained model for text generation
-generator = pipeline('text-generation', model='gpt2')
+# Define the task as text generation
+task = 'text-generation'
+
+# Specify the model to be used
+model_name = 'gpt2'
+
+# Load the pre-trained model for text generation
+generator = pipeline(task, model=model_name)
 ```
 ▶ Run the code
 
@@ -82,9 +88,18 @@ generator = pipeline('text-generation', model='gpt2')
 2️⃣ Copy and paste the following code into the new code cell.  
 Explanation of Code: <a href="https://chatgpt.com/share/67caf460-e874-8004-a418-040789cda3cf" target="_blank">ChatGPT Link</a>
 ```python
-# Use the model to generate text based on a given prompt
-output = generator("Once upon a time, in a faraway land, there was a magical forest.", max_length=100)
-print(output[0]['generated_text'])
+# Define the input text prompt
+prompt_text = "Once upon a time, in a faraway land, there was a magical forest."
+
+# Set the maximum length for generated text
+max_length = 100
+
+# Generate text based on the given prompt
+output = generator(prompt_text, max_length=max_length)
+
+# Extract and print the generated text
+generated_text = output[0]['generated_text']
+print(generated_text)
 ```
 ▶ Run the code
 
@@ -101,16 +116,30 @@ The model will continue the sentence, creating a short AI-generated story! 📖
 Explanation of Code: <a href="https://chatgpt.com/share/67caf4c1-cfe4-8004-b55c-20ed9f92f25c" target="_blank">ChatGPT Link</a>
 
 ```python
-# Load a pre-trained model for question answering
-qa_pipeline = pipeline('question-answering', model='distilbert-base-uncased-distilled-squad')
+# Define the task as question answering
+task_qa = 'question-answering'
 
-# Example question and context
-context = "Hugging Face is a company that provides tools and models for natural language processing. Their library, Transformers, is widely used in AI."
-question = "What does Hugging Face do?"
+# Specify the model to be used
+qa_model_name = 'distilbert-base-uncased-distilled-squad'
+
+# Load the pre-trained model for question answering
+qa_pipeline = pipeline(task_qa, model=qa_model_name)
+
+# Define the context for the question
+context_text = """
+Hugging Face is a company that provides tools and models for natural language processing.
+Their library, Transformers, is widely used in AI.
+"""
+
+# Define the question
+question_text = "What does Hugging Face do?"
 
 # Use the model to answer the question based on the context
-result = qa_pipeline(question=question, context=context)
-print("Answer:", result['answer'])
+result = qa_pipeline(question=question_text, context=context_text)
+
+# Extract and print the answer
+answer_text = result['answer']
+print("Answer:", answer_text)
 ```
 ▶ Run the code
 
