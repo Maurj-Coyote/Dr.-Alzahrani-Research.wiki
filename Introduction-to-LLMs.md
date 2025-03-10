@@ -30,13 +30,13 @@ A **Large Language Model (LLM)** is a type of AI model that can understand and g
 ## 🔥 2. How do LLMs work?
 ### 🛠️ How Do LLMs Generate Text?
 - #### 📚 Training on Large Datasets  
-- - LLMs are trained on **billions of words** from books, articles, and websites.
+  - LLMs are trained on **billions of words** from books, articles, and websites.
 
 - #### 🔍 Predicting the Next Word  
   - When given a sentence, the model predicts the most likely next word.
 
 - #### ✍️ Generating Coherent Responses  
-- - By repeating this process, it forms complete sentences that make sense.
+  - By repeating this process, it forms complete sentences that make sense.
 
 📌 **Example: How AI predicts text**
 Input: "The sky is" Predicted Output: "blue because of the way light scatters."
