@@ -208,7 +208,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 
 ---
 
-## 🔗 Additional Resources 📚
+🔗 Additional Resources 📚
 - [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing) – Explore CSUSB's HPC resources, training, and support for research and computational tasks.
 - [Google Cloud Skills Boost: Machine Learning on Google Cloud](https://www.cloudskillsboost.google/course_templates/539) – Learn how to implement machine learning and AI models on Google Cloud's scalable infrastructure.
 - [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
