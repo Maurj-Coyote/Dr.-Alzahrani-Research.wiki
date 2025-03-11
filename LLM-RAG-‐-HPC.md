@@ -43,23 +43,23 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 
 Once you sign in to the CSUSB HPC portal, follow these steps to configure and launch your server:
 
-### Step 1: Access the HPC JupyterHub
-1️⃣ Log into CSUSB HPC Portal using your school credentials.
-2️⃣ Click CI Logon and authenticate.
-3️⃣ Navigate to JupyterHub from the dashboard.
+### Step 1: Access the HPC JupyterHub   
+1️⃣ Log into CSUSB HPC Portal using your school credentials.   
+2️⃣ Click CI Logon and authenticate.   
+3️⃣ Navigate to JupyterHub from the dashboard.   
 
-### Step 2: Configure Your Server
-1️⃣ Click Start My Server or Launch Server if prompted.
-2️⃣ Under Advanced Options, adjust the following:
+### Step 2: Configure Your Server   
+1️⃣ Click Start My Server or Launch Server if prompted.   
+2️⃣ Under Advanced Options, adjust the following:   
 
 - GPUs: 0 (since this lab does not require GPUs)
 - GPU Type: Leave as Any
 - Cores: 4 (default)
 - RAM: 16 GB (default)
-3️⃣ Under Image, select:
-✅ Stack Datascience
-### Step 3: Start Your Server
-1️⃣ Scroll down and click Start to launch the server.
+3️⃣ Under Image, select:   
+✅ Stack Datascience   
+### Step 3: Start Your Server   
+1️⃣ Scroll down and click Start to launch the server.   
 2️⃣ Wait for the server to initialize. Once it is ready, JupyterHub will open in a new tab.
 
 ✅ Now your server is ready for the workshop! 🚀
