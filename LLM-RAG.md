@@ -219,7 +219,7 @@ Now that you have learned how to retrieve and generate responses using RAG, try 
 
 🔗 Additional AI Resources 📚
 
-- [Google Colab Guide](https://colab.research.google.com/) – Free cloud-based Jupyter Notebooks for AI and machine learning experiments.
+- [Google Colab Guide](https://colab.research.google.com/)
 - [What is retrieval-augmented generation (RAG)?](https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-retrieval-augmented-generation-rag)
 - [AWS: What is Retrieval-Augmented Generation (RAG)?](https://aws.amazon.com/what-is/retrieval-augmented-generation/)
 
