@@ -42,7 +42,7 @@ RAG enhances LLMs by integrating **retrieval** and **generation** to provide mor
 
 ---
 
-## 🔧 **3. Hands-on: Using LLM and RAG for Text Generation**
+## 🔧 **3. Hands-on: Setting Up LLM and RAG for Text Generation**
 
 ### 🚀 **Step 1: Open [Google Colab](https://colab.research.google.com/)**
 
@@ -87,7 +87,8 @@ Run the following code to check if authentication is successful:
 
 ---
 
-### 📚 **Step 4: Install and Import Required Libraries**
+## Setting Up LLM and RAG for Text Generation
+### 📚 **Step 1: Install and Import Required Libraries**
 
 Before importing the libraries, install the necessary dependencies by running the following command:
 
@@ -118,7 +119,7 @@ import faiss
 
 3️⃣ Click **Run** (▶) to import the libraries.
 
-### 🧠 **Step 5: Load a Pre-Trained RAG Model**
+### 🧠 **Step 2: Load a Pre-Trained RAG Model**
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
@@ -150,7 +151,7 @@ Type **'y'** and press **Enter** to allow the model to load properly. This is re
 
 
 
-### 📚 **Step 6: Prepare a Query and Retrieve Information**
+### 📚 **Step 3: Prepare a Query and Retrieve Information**
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
@@ -169,7 +170,7 @@ retrieved_docs = None
 
 3️⃣ Click **Run** (▶) to retrieve documents related to the query.
 
-### ✨ **Step 7: Generate a Response Using the Retrieved Documents**
+### ✨ **Step 4: Generate a Response Using the Retrieved Documents**
 
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
@@ -207,7 +208,7 @@ Now that you have learned how to retrieve and generate responses using RAG, try 
 
 ---
 
-## 🎯 **4. Wrap-Up & Next Steps**  
+## 🎯 **5. Wrap-Up & Next Steps**  
 🎉 Congratulations! You learned how to:  
 ✅ Use a **Large Language Model (LLM)** for text generation.  
 ✅ Implement **Retrieval-Augmented Generation (RAG)** to improve text generation.  
