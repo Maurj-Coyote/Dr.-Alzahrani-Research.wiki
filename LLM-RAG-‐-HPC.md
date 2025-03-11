@@ -50,7 +50,6 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 
 ## 💻 **3. Install Dependencies, Setup Kaggle, and Download Dataset**
 
-### Step 1: Open Terminal in JupyterLab
 1️⃣ Click **Terminal** in JupyterLab.    
 2️⃣ Run the following commands:    
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
@@ -89,15 +88,13 @@ unzip google-playstore-apps.zip
 ls -lh  
 ```
 
-### Step 2: Run the Code
-
 ✅ **Now you have installed dependencies and downloaded the dataset! 🎉**
 
 ---
 
 ## 📚 **4: Load and Preprocess the Dataset in Jupyter Notebook**
 
-### Step 3: Load the Dataset into a Pandas DataFrame    
+### Step 1: Load the Dataset into a Pandas DataFrame    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1d6c-9c98-8004-8d4e-71cacaa3d24d)    
@@ -119,7 +116,7 @@ print(playstore_df.head())
 
 ✅ **You should now see your dataset displayed!** 🎉
 
-### Step 4: Clean and Prepare Data for RAG    
+### Step 2: Clean and Prepare Data for RAG    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1dbe-8580-8004-8d58-e95625a51e73)    
