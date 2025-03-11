@@ -8,7 +8,7 @@
 ## 📌 What You Will Learn 🧠💡
 ✅ Why use **HPC** for running LLMs? 🚀  
 ✅ How to access and navigate **CSUSB HPC & JupyterLab** 🖥️  
-✅ Basics of **LLMs** and how they generate text ✍️  
+✅ Install essential Libraries and Kaggle dataset ✍️  
 ✅ How to run **pre-trained LLMs on HPC** for faster processing ⏩  
 ✅ Using **Hugging Face Transformers** for text generation and QA  
 ✅ Working with a **Kaggle dataset** for real-world applications 📊  
@@ -228,8 +228,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 
 🔗 Additional Resources 📚
 - [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing) – Explore CSUSB's HPC resources, training, and support for research and computational tasks.
-- [Google Cloud Skills Boost: Machine Learning on Google Cloud](https://www.cloudskillsboost.google/course_templates/539) – Learn how to implement machine learning and AI models on Google Cloud's scalable infrastructure.
-- [Google Colab Guide](https://colab.research.google.com/) – A free cloud-based Jupyter Notebook for running AI experiments.
-- [Microsoft Learn: Get Started with Prompt Flow](https://learn.microsoft.com/en-us/training/modules/get-started-prompt-flow/) – Explore how to design and optimize prompts for AI models using Microsoft's Prompt Flow.
+- [Microsoft Learn: Introduction to large language models](https://learn.microsoft.com/en-us/training/modules/introduction-large-language-models/)
+- [What is LLM (Large Language Model)?](https://aws.amazon.com/what-is/large-language-model/)
 
 🎉 **Keep exploring AI, and see you at the next workshop!** 🚀
