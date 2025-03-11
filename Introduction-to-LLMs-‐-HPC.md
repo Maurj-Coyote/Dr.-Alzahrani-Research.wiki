@@ -227,7 +227,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
 
 
 ### 🔗 Additional Resources 📚
-- [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing) – Explore CSUSB's HPC resources, training, and support for research and computational tasks.
+- [CSUSB: High-Performance Computing (HPC) Resources](https://www.csusb.edu/faculty-center-for-excellence/idat/high-performance-computing)
 - [Microsoft Learn: Introduction to large language models](https://learn.microsoft.com/en-us/training/modules/introduction-large-language-models/)
 - [What is LLM (Large Language Model)?](https://aws.amazon.com/what-is/large-language-model/)
 
