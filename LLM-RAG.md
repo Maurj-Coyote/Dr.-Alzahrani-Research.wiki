@@ -11,6 +11,7 @@
 ✅ What are **Large Language Models (LLMs)**?  
 ✅ What is **Retrieval-Augmented Generation (RAG)**?  
 ✅ Hands-on: Using LLM and RAG for Text Generation  
+✅ Setting Up LLM and RAG for Text Generation   
 ✅ How to use **RAG** with **Hugging Face** to enhance text generation  
 ✅ Hands-on coding with **Google Colab** and **Hugging Face**  
 
@@ -87,7 +88,7 @@ Run the following code to check if authentication is successful:
 
 ---
 
-## Setting Up LLM and RAG for Text Generation
+## 🔧 **4. Setting Up LLM and RAG for Text Generation**
 ### 📚 **Step 1: Install and Import Required Libraries**
 
 Before importing the libraries, install the necessary dependencies by running the following command:
