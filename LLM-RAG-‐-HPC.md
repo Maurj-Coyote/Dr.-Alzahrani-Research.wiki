@@ -73,13 +73,29 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 
 ```bash
-# Install essential Python libraries for data analysis and retrieval
+# Install Pandas, a powerful library for data manipulation and analysis, 
+# providing data structures like DataFrames for handling structured data.
 pip install --user pandas  
+
+# Install Seaborn, a statistical data visualization library built on top of Matplotlib, 
+# useful for creating informative and attractive graphs.
 pip install --user seaborn  
+
+# Install Matplotlib, a fundamental plotting library for Python, 
+# enabling the creation of static, animated, and interactive visualizations.
 pip install --user matplotlib  
+
+# Install the Kaggle API library, which allows users to download datasets, 
+# submit solutions, and interact with Kaggle’s platform programmatically.
 pip install --user kaggle  
+
+# Install FAISS (Facebook AI Similarity Search), an efficient library for 
+# similarity search and clustering of dense vectors, optimized for fast retrieval.
 pip install --user faiss-cpu  
-pip install --user transformers  
+
+# Install Hugging Face's Transformers library, which provides pre-trained models 
+# for various NLP tasks such as text classification, translation, and generation.
+pip install --user transformers   
 
 # Temporarily add Kaggle to your system PATH
 export PATH=~/.local/bin:$PATH  
