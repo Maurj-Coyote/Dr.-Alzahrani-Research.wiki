@@ -143,7 +143,7 @@ print(playstore_df.head())
 
 ## 🤖 **5. Implementing Retrieval-Augmented Generation (RAG)**
 
-### Step 5: Install and Import Required Libraries    
+### Step 1: Install and Import Required Libraries    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e19-a334-8004-b603-1f7d4a2034a2)    
@@ -155,7 +155,7 @@ import faiss
 ```
 ▶ Click **Run** (▶) to import the libraries.
 
-### Step 6: Load a Pre-Trained RAG Model    
+### Step 2: Load a Pre-Trained RAG Model    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1e75-6a94-8004-b865-f43171fe3604)    
@@ -175,7 +175,7 @@ model = pipeline("text-generation", model=generation_model)
 ```
 ▶ Click **Run** (▶) to load the pre-trained model.
 
-### Step 7: Define Query and Retrieve Information    
+### Step 3: Define Query and Retrieve Information    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1ebe-2cf4-8004-98f1-4f71c9d6d1ab)    
@@ -192,7 +192,7 @@ retrieved_docs = None
 ```
 ▶ Click **Run** (▶) to retrieve information.
 
-### Step 8: Generate a Response    
+### Step 4: Generate a Response    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f35-4c38-8004-b5dd-9f91a69c3fa2)    
@@ -215,8 +215,7 @@ print("Generated Answer:", generated_response)
 ---
 
 ## 📊 **6: Analyzing Retrieval Efficiency**
-
-### Step 9: Visualizing Retrieval Success Rate    
+    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
 2️⃣ Copy and paste the following code into the new code cell.  
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1f85-ef38-8004-88b3-972f1e37ca9f)    
