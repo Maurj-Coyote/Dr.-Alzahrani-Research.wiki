@@ -32,8 +32,7 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 
 ### Step 1: Access the HPC JupyterHub   
 1️⃣ Log into [CSUSB HPC Portal](https://csusb-hpc.nrp-nautilus.io/) using your school credentials.   
-2️⃣ Click CI Logon and authenticate.   
-3️⃣ Navigate to JupyterHub from the dashboard.   
+2️⃣ Click CI Logon and authenticate.
 
 ### Step 2: Configure Your Server   
 1️⃣ Click Start My Server or Launch Server if prompted.   
