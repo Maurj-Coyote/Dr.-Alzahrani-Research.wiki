@@ -253,9 +253,9 @@ plt.show()
 ## 🎯 **7. Wrap-Up & Next Steps**  
 🎉 Congratulations! You learned how to:
 
-✅ **Use HPC for Large-Scale Retrieval-Augmented Generation (RAG)**
-✅ **Download and process large datasets efficiently**
-✅ **Generate responses using an AI model**
+✅ **Use HPC for Large-Scale Retrieval-Augmented Generation (RAG)**   
+✅ **Download and process large datasets efficiently**   
+✅ **Generate responses using an AI model**   
 ✅ **Analyze and visualize retrieval success**
 
 🚀 **Next Workshop:** [🔍 Ethical AI & Future Trends](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/hpc-ethical-ai)  
