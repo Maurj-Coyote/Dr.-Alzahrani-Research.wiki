@@ -15,7 +15,7 @@
 
 ---
 
-## 🏆 Why use **HPC** for running LLMs? 🚀
+## 🏆 1. Why use **HPC** for running LLMs? 🚀
 ### 🚀 The Power of High-Performance Computing (HPC)
 LLMs are computationally expensive! Running them on personal devices can be **slow**, **memory-intensive**, and sometimes **impossible**. HPC systems solve this by:
 - **Parallelizing workloads** for faster execution ⚡
@@ -26,7 +26,7 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ---
 
-## 🔥 1. How to access and navigate **CSUSB HPC & JupyterLab** 🖥️
+## 🔥 2. How to access and navigate **CSUSB HPC & JupyterLab** 🖥️
 
 Once you sign in to the CSUSB HPC portal, follow these steps to configure and launch your server:
 
@@ -53,7 +53,7 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 
 ---
 
-## 🔧 2. Basics of **LLMs** and how they generate text ✍️  
+## 🔧 3. Basics of **LLMs** and how they generate text ✍️  
 ### 📁 Step 2: Install Required Libraries
 Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:    
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
@@ -97,7 +97,7 @@ ls -lh
 
 ---
 
-## 🤖 3. How to run **pre-trained LLMs on HPC** for faster processing ⏩ 
+## 🤖 4. How to run **pre-trained LLMs on HPC** for faster processing ⏩ 
 ### 🏗️ Step 3: Load Dataset into Jupyter Notebook
 1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
 2️⃣ In the first code cell, run:    
