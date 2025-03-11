@@ -26,14 +26,31 @@ LLMs are computationally expensive! Running them on personal devices can be **sl
 
 ---
 
-## 🔥 1. How to access and navigate **CSUSB HPC & JupyterLab** 🖥️ 
-### 🖥️ Step 1: Log in to CSUSB HPC
-1️⃣ Open a web browser and go to [CSUSB HPC Portal](https://hpc.csusb.edu/)  
-2️⃣ Click **CI Logon** and use your school credentials to sign in  
-3️⃣ Once logged in, find and **click on JupyterHub**   
-4️⃣ **Launch JupyterLab** by selecting the latest available version
+## 🔥 1. How to access and navigate **CSUSB HPC & JupyterLab** 🖥️
 
-✅ **Success!** You are now inside your HPC environment. 🎉
+Once you sign in to the CSUSB HPC portal, follow these steps to configure and launch your server:
+
+### Step 1: Access the HPC JupyterHub   
+1️⃣ Log into CSUSB HPC Portal using your school credentials.   
+2️⃣ Click CI Logon and authenticate.   
+3️⃣ Navigate to JupyterHub from the dashboard.   
+
+### Step 2: Configure Your Server   
+1️⃣ Click Start My Server or Launch Server if prompted.   
+2️⃣ Under Advanced Options, adjust the following:   
+
+- GPUs: 0 (since this lab does not require GPUs)
+- GPU Type: Leave as Any
+- Cores: 4 (default)
+- RAM: 16 GB (default)
+ 
+3️⃣ Under Image, select:   
+✅ Stack Datascience   
+### Step 3: Start Your Server   
+1️⃣ Scroll down and click Start to launch the server.   
+2️⃣ Wait for the server to initialize. Once it is ready, JupyterHub will open in a new tab.
+
+✅ Now your server is ready for the workshop! 🚀
 
 ---
 
