@@ -113,7 +113,7 @@ playstore_df = pd.read_csv(dataset_path)
 # Display first few rows
 print(playstore_df.head())  
 ```
-▶ Click **Run** (▶) and check the output.
+3️⃣ Click **Run** (▶) and check the output.
 
 ✅ **You should now see your dataset displayed!** 🎉
 
@@ -136,7 +136,7 @@ playstore_df.drop_duplicates(inplace=True)
 # Display cleaned dataset
 print(playstore_df.head())  
 ```
-▶ Click **Run** (▶) and check the output.
+3️⃣ Click **Run** (▶) and check the output.
 
 ✅ **Now your dataset is clean and ready for retrieval-augmented generation.**
 
@@ -174,7 +174,7 @@ generation_model = "gpt2"
 # Load text generation model
 model = pipeline("text-generation", model=generation_model)  
 ```
-▶ Click **Run** (▶) to load the pre-trained model.
+3️⃣ Click **Run** (▶) to load the pre-trained model.
 
 ### Step 3: Define Query and Retrieve Information    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
@@ -191,7 +191,7 @@ input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
 # Retrieval disabled since retriever is removed
 retrieved_docs = None  
 ```
-▶ Click **Run** (▶) to retrieve information.
+3️⃣ Click **Run** (▶) to retrieve information.
 
 ### Step 4: Generate a Response    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
@@ -208,7 +208,7 @@ generated_response = output[0]['generated_text']
 # Print generated answer
 print("Generated Answer:", generated_response)  
 ```
-▶ Click **Run** (▶) to generate a response.
+3️⃣ Click **Run** (▶) to generate a response.
 
 📌 **Expected Output:**
 - The model generates an answer using retrieval-based augmentation.
@@ -241,7 +241,7 @@ plt.title("Distribution of App Categories in Google Playstore")
 # Display the plot
 plt.show()  
 ```
-▶ Click **Run** (▶) and check the output.
+3️⃣ Click **Run** (▶) and check the output.
 
 ✅ **You should see a distribution of app categories.**
 
