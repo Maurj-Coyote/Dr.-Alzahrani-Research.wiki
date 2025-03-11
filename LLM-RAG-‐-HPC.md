@@ -154,7 +154,7 @@ print(playstore_df.head())
 from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGeneration  
 import faiss  
 ```
-▶ Click **Run** (▶) to import the libraries.
+3️⃣ Click **Run** (▶) to import the libraries.
 
 ### Step 2: Load a Pre-Trained RAG Model    
 1️⃣ Click **+ Code** in the top left to add a new code cell.  
