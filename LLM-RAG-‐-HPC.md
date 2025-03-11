@@ -55,7 +55,8 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 - GPUs: 0 (since this lab does not require GPUs)
 - GPU Type: Leave as Any
 - Cores: 4 (default)
-- RAM: 16 GB (default)   
+- RAM: 16 GB (default)
+ 
 3️⃣ Under Image, select:   
 ✅ Stack Datascience   
 ### Step 3: Start Your Server   
