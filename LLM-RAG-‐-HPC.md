@@ -51,7 +51,7 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 1️⃣ Click Start My Server or Launch Server if prompted.   
 2️⃣ Under Advanced Options, adjust the following:   
 
-- GPUs: 0 (since this lab does not require GPUs)
+- GPUs: 2
 - GPU Type: Leave as Any
 - Cores: 4 (default)
 - RAM: 16 GB (default)
