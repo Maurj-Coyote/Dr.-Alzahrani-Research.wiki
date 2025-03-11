@@ -16,7 +16,7 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 
 ## 📌 **What You Will Learn** 🧠💡  
 ✅ **Why Use HPC Instead of a Local Computer?**  
-✅ **Access HPC Terminal via JupyterHub**  
+✅ **Access HPC Terminal via CSUSB HPC Portal**  
 ✅ **Install Dependencies, Setup Kaggle, and Download Dataset**   
 ✅ **Load and Preprocess the Dataset in Jupyter Notebook**  
 ✅ **Implementing Retrieval-Augmented Generation (RAG)**  
@@ -39,7 +39,7 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 
 ---
 
-## 🔍 **2: Access HPC Terminal via JupyterHub**
+## 🔍 **2: Access HPC Terminal via CSUSB HPC Portal**
 
 Once you sign in to the CSUSB HPC portal, follow these steps to configure and launch your server:
 
