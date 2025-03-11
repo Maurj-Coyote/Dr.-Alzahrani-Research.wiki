@@ -15,11 +15,12 @@ Traditional LLMs struggle with retrieving up-to-date information. **RAG enhances
 ---
 
 ## 📌 **What You Will Learn** 🧠💡  
-✅ **Why HPC is essential for Large-Scale RAG**  
-✅ **How to set up a high-performance AI environment on CSUSB HPC**  
-✅ **How to process large datasets from Kaggle efficiently**  
-✅ **How to build a scalable retrieval-augmented generation system**  
-✅ **How to visualize and analyze retrieval efficiency using Python**  
+✅ **Why Use HPC Instead of a Local Computer?**  
+✅ **Access HPC Terminal via JupyterHub**  
+✅ **Install Dependencies, Setup Kaggle, and Download Dataset**   
+✅ **Load and Preprocess the Dataset in Jupyter Notebook**  
+✅ **Implementing Retrieval-Augmented Generation (RAG)**  
+✅ **Analyzing Retrieval Efficiency**  
 
 ---
 
