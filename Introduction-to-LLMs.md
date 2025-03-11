@@ -154,7 +154,7 @@ print("Answer:", answer_text)
 
 🚀 **Next Workshop:** [📚 LLM + RAG (AI-Powered Search)](https://github.com/DrAlzahrani/HPC-AI-Resources/wiki/personal-computer-llm-rag)
 
-🔗 Additional AI Resources 📚
+### 🔗 Additional AI Resources 📚
 
 - [Google Colab Guide](https://colab.research.google.com/)
 - [Google Colab Gude LLM] - Does not exist
