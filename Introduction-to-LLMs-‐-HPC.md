@@ -53,18 +53,21 @@ Once you sign in to the CSUSB HPC portal, follow these steps to configure and la
 
 ---
 
-## 🔧 3. Basics of **LLMs** and how they generate text ✍️  
-### 📁 Step 2: Install Required Libraries
+## 🔧 3. Install essential Libraries and Kaggle dataset ✍️  
+
 Now that you have your **HPC terminal** open, install essential libraries and configure Kaggle:    
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1712-6940-8004-9dd6-df6e5b2542c1)
 ```bash
-# Install essential Python libraries
+# Install essential Python libraries for data manipulation and analysis
 pip install --user pandas  
 
+# Install seaborn for data visualization, useful for plotting and analyzing trends
 pip install --user seaborn  
 
+# Install matplotlib for creating static, animated, and interactive visualizations
 pip install --user matplotlib  
 
+# Install Kaggle API to download datasets directly from Kaggle into the HPC environment
 pip install --user kaggle  
 
 # Temporarily add Kaggle to system PATH
@@ -92,13 +95,13 @@ unzip google-playstore-apps.zip
 ls -lh  
 ```
 
-▶ Run the code    
+3️⃣ Run the code ▶    
 ✅ **Success!** Dataset downloaded and ready for analysis. 🎉
 
 ---
 
 ## 🤖 4. How to run **pre-trained LLMs on HPC** for faster processing ⏩ 
-### 🏗️ Step 3: Load Dataset into Jupyter Notebook
+### 🏗️ Step 1: Load Dataset into Jupyter Notebook
 1️⃣ In **JupyterLab**, open a **new notebook** (Python 3 Kernel).  
 2️⃣ In the first code cell, run:    
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1794-47c4-8004-86e4-4231aa963ed4)
@@ -122,12 +125,12 @@ column_names = playstore_df.columns.tolist()
 # Print column names
 print("\nColumn Names:", column_names)  
 ```
-▶ Run the code    
+3️⃣ Run the code ▶    
 ✅ **Success!** Dataset is now loaded into your notebook and ready for analysis.
 
 ---
 
-### ✍️ Step 4: Using **Hugging Face Transformers** for text generation and QA  
+### ✍️ Step 2: Using **Hugging Face Transformers** for text generation and QA  
 This step demonstrates how an LLM can generate text based on a given prompt.
 
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb17fa-9d94-8004-82cf-28100b37fbdb)
@@ -166,14 +169,14 @@ generated_story = output[0]['generated_text']
 print("Generated Story:")  
 print(generated_story)  
 ```
-▶ Run the code    
+4️⃣ Run the code ▶    
 📌 **Expected Output:** A short AI-generated futuristic story! 📖
 
 💡 **Challenge:** Modify the `prompt` variable to explore different stories.
 
 ---
 
-### 🤔 Step 5: Analyze App Descriptions with GPT-2
+### 🤔 Step 3: Analyze App Descriptions with GPT-2
 Instead of manually writing descriptions, let’s use GPT-2 to generate app descriptions automatically.
 
 [ChatGPT explanation for the code](https://chatgpt.com/share/67cb1863-4454-8004-844c-41cb9b1f197e)
@@ -205,7 +208,7 @@ for app, output in zip(playstore_df['App Name'][:10], outputs):
     generated_text = output[0]['generated_text']  
     print(f"{app}: {generated_text}")  
 ```
-▶ Run the code    
+4️⃣ Run the code ▶    
 📌 **Expected Output:** AI-generated app descriptions for multiple apps.
 
 💡 **Challenge:** Try processing more than 10 apps to analyze the variety of AI-generated text.
