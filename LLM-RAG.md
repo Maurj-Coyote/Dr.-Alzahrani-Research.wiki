@@ -10,10 +10,9 @@
 ## 📌 **What You Will Learn** 🧠💡  
 ✅ What are **Large Language Models (LLMs)**?  
 ✅ What is **Retrieval-Augmented Generation (RAG)**?  
-✅ How LLMs and RAG work together to improve performance  
+✅ Hands-on: Using LLM and RAG for Text Generation  
 ✅ How to use **RAG** with **Hugging Face** to enhance text generation  
 ✅ Hands-on coding with **Google Colab** and **Hugging Face**  
-✅ Introduction to **Vector Databases** for efficient retrieval  
 
 ---
 
@@ -101,7 +100,7 @@ Before importing the libraries, install the necessary dependencies by running th
 !pip install transformers faiss-cpu datasets  
 ```
 
-▶ Click **Run** (▶) to install the required packages.
+3️⃣ Click **Run** (▶) to install the required packages.
 
 These dependencies are not pre-loaded in google colab and need to be explicitly installed. 
 
@@ -117,7 +116,7 @@ from transformers import pipeline, RagTokenizer, RagRetriever, RagSequenceForGen
 import faiss  
 ```
 
-▶ Click **Run** (▶) to import the libraries.
+3️⃣ Click **Run** (▶) to import the libraries.
 
 ### 🧠 **Step 5: Load a Pre-Trained RAG Model**
 
@@ -139,7 +138,7 @@ generation_model = "gpt2"
 model = pipeline("text-generation", model=generation_model)  
 ```
 
-▶ Click **Run** (▶) to load the pre-trained RAG model.
+3️⃣ Click **Run** (▶) to load the pre-trained RAG model.
 
 📌 **Note:** When running this step, you may see a prompt asking:
 
@@ -168,7 +167,7 @@ input_dict = tokenizer.prepare_seq2seq_batch(query, return_tensors="pt")
 retrieved_docs = None  
 ```
 
-▶ Click **Run** (▶) to retrieve documents related to the query.
+3️⃣ Click **Run** (▶) to retrieve documents related to the query.
 
 ### ✨ **Step 7: Generate a Response Using the Retrieved Documents**
 
@@ -187,7 +186,7 @@ generated_text = output[0]['generated_text']
 print("Generated Answer:", generated_text)  
 ```
 
-▶ Click **Run** (▶) to generate a response based on the retrieved documents.
+3️⃣ Click **Run** (▶) to generate a response based on the retrieved documents.
 
 📌 **Expected Output:**
 
