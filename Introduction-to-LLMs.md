@@ -141,7 +141,7 @@ print("Answer:", answer_text)
 ```
 3️⃣ Run the code ▶
 
-📌 Expected Output: provides tools and models for natural language processing.
+📌 Expected Output: The model will generate text from our given context.
 
 ---
 
